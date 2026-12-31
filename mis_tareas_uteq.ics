@@ -2,780 +2,780 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SELF ASSESSMENT UNIT 3 Sem. 5 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 7.00 de 10\n🚀 Apertura: 28/11/2026 10:30\n⏰ Cierre: 02/12/2026 13:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
-DTEND:20261202T180000Z
-DTSTART:20261128T153000Z
-SUMMARY:🟢 [7.00 de 10] [INGLES III] Cuestionario SELF ASSESSMENT UNIT 3 Sem. 5 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)
-UID:bfd9039b-defd-4d5d-b987-2c5554fd214a@bfd9.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea VIDEO DE EXPOSICION - GRUPAL- C# Sem. 9 EXPOSICIONES Grupal Bloqueada Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.50 de 10\n🚀 Apertura: 21/12/2026 07:00\n⏰ Cierre: 23/12/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20261224T045500Z
-DTSTART:20261221T120000Z
-SUMMARY:🟢 [9.50 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea VIDEO DE EXPOSICION - GRUPAL- C# Sem. 9 EXPOSICIONES Grupal Bloqueada Formativa (Autoevaluación)
-UID:cb5bd9ef-509a-4a7d-b17f-7bd543f6d465@cb5b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SELF-ASSESSMENT: UNIT 2 Sem. 3 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 14/11/2026 10:30\n⏰ Cierre: 18/11/2026 13:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
-DTEND:20261118T180000Z
-DTSTART:20261114T153000Z
-SUMMARY:🟢 [9.00 de 10] [INGLES III] Cuestionario SELF-ASSESSMENT: UNIT 2 Sem. 3 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)
-UID:b6e6abbb-dc7f-48ec-9373-f32721bab19e@b6e6.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 3- TEMAS 1 Y 2 Sem. 13 PRÁCTICAS FUERA DE CLASE Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 18/01/2027 00:00\n⏰ Cierre: 24/01/2027 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20270125T045500Z
-DTSTART:20270118T050000Z
-SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 3- TEMAS 1 Y 2 Sem. 13 PRÁCTICAS FUERA DE CLASE Individual
-UID:77fd457f-6575-457a-aad3-3e12754561f8@77fd.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SELF-ASSESSMENT: UNIT 8 Sem. 16 LECCIONES FRECUENTES Formativa (Autoevaluación)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 08/02/2027 00:00\n⏰ Cierre: 14/02/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
-DTEND:20270214T050000Z
-DTSTART:20270208T050000Z
-SUMMARY:🔴 [INGLES III] Cuestionario SELF-ASSESSMENT: UNIT 8 Sem. 16 LECCIONES FRECUENTES Formativa (Autoevaluación)
-UID:f6f3b0ef-87c4-4106-b5da-dcc4500cea8d@f6f3.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea Teorema fundamental del Cálculo Sem. 11 TAREAS Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 04/01/2027 00:00\n⏰ Cierre: 10/01/2027 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20270111T045900Z
-DTSTART:20270104T050000Z
-SUMMARY:🔴 [CÁLCULO INTEGRAL] Tarea Teorema fundamental del Cálculo Sem. 11 TAREAS Individual
-UID:5babdffc-cd50-43d1-97bf-141ef00900c8@5bab.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea PRACTICA EN CLASE- FUNCIONES Sem. 10 PRÁCTICAS EN CLASE Individual Formativa (Autoevaluación)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 28/12/2026 00:00\n⏰ Cierre: 03/01/2027 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20270104T045500Z
-DTSTART:20261228T050000Z
-SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea PRACTICA EN CLASE- FUNCIONES Sem. 10 PRÁCTICAS EN CLASE Individual Formativa (Autoevaluación)
-UID:2fd86752-540b-4fb1-a54c-d897c6ffb601@2fd8.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea EVALUACIÓN PARCIAL 2 Sem. 17 LECCIÓN PARCIAL Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 15/02/2027 00:00\n⏰ Cierre: 21/02/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20270221T050000Z
-DTSTART:20270215T050000Z
-SUMMARY:🔴 [CÁLCULO INTEGRAL] Tarea EVALUACIÓN PARCIAL 2 Sem. 17 LECCIÓN PARCIAL Individual
-UID:bb42463c-fa95-4db9-97da-456f6f5f048d@bb42.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 07/03/2027 18:00\n⏰ Cierre: 07/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20270307T230000Z
-DTSTART:20270307T230000Z
-SUMMARY:🔴 [CÁLCULO INTEGRAL] Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)
-UID:330834f0-9c95-4c39-94ea-ff92e4396f0d@3308.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea PRACTICA EXPERIMENTAL 1- UNIDAD 1 Sem. 3 PRÁCTICA EXPERIMENTAL Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 09/11/2026 00:00\n⏰ Cierre: 15/11/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20261116T045500Z
-DTSTART:20261109T050000Z
-SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea PRACTICA EXPERIMENTAL 1- UNIDAD 1 Sem. 3 PRÁCTICA EXPERIMENTAL Individual Bloqueada
-UID:d01aa0bc-39d3-475b-8a45-ab037890cf36@d01a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Tarea Del mundo real al modelo E-R: diseño conceptual de un sistema de información Sem. 5 PRÁCTICA EXPERIMENTAL Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 23/11/2026 00:00\n⏰ Cierre: 29/11/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
-DTEND:20261130T045900Z
-DTSTART:20261123T050000Z
-SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Tarea Del mundo real al modelo E-R: diseño conceptual de un sistema de información Sem. 5 PRÁCTICA EXPERIMENTAL Grupal Bloqueada
-UID:7973f0bd-1493-45c6-beb6-93a94ea8ef1e@7973.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario DIAGNOSTIC TEST Sem. 1 LECCIONES FRECUENTES Bloqueado Diagnóstico\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 7.83 de 10\n🚀 Apertura: 31/10/2026 09:45\n⏰ Cierre: 31/10/2026 10:30\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
-DTEND:20261031T153000Z
-DTSTART:20261031T144500Z
-SUMMARY:🟢 [7.83 de 10] [INGLES III] Cuestionario DIAGNOSTIC TEST Sem. 1 LECCIONES FRECUENTES Bloqueado Diagnóstico
-UID:d104629a-bec5-43f4-9e30-6f7773eddddf@d104.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Tarea TAREA Conversiones y Aritmética Binaria Sem. 2 TAREAS Individual Bloqueada Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 02/11/2026 00:00\n⏰ Cierre: 15/11/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
-DTEND:20261116T045900Z
-DTSTART:20261102T050000Z
-SUMMARY:🟢 [10.00 de 10] [SISTEMAS ELECTRÓNICOS DIGITALES] Tarea TAREA Conversiones y Aritmética Binaria Sem. 2 TAREAS Individual Bloqueada Formativa (Autoevaluación)
-UID:7f5171fb-cc8f-489b-8729-44673aecd065@7f51.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Cuestionario EVALUACIÓN DIAGNÓSTICA Sem. 1 LECCIONES FRECUENTES Bloqueado Diagnóstico\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 8.00 de 10\n🚀 Apertura: 26/10/2026 00:00\n⏰ Cierre: 30/10/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
-DTEND:20261031T045500Z
-DTSTART:20261026T050000Z
-SUMMARY:🟢 [8.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Cuestionario EVALUACIÓN DIAGNÓSTICA Sem. 1 LECCIONES FRECUENTES Bloqueado Diagnóstico
-UID:54628f7d-75f5-4bca-841c-7a5da1166366@5462.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea Estructuras de control en C# y lógica algorítmica Sem. 6 PRÁCTICA EXPERIMENTAL Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.10 de 10\n🚀 Apertura: 30/11/2026 00:00\n⏰ Cierre: 24/12/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20261225T045500Z
-DTSTART:20261130T050000Z
-SUMMARY:🟢 [9.10 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea Estructuras de control en C# y lógica algorítmica Sem. 6 PRÁCTICA EXPERIMENTAL Grupal Bloqueada
-UID:55f7a634-73a5-469c-bd57-78c205b68f72@55f7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea EVALUACION PRIMER CORTE EVALUATIVO Sem. 9 LECCIÓN PARCIAL Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 24/12/2026 13:31\n⏰ Cierre: 26/12/2026 09:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
-DTEND:20261226T140000Z
-DTSTART:20261224T183100Z
-SUMMARY:🟢 [10.00 de 10] [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea EVALUACION PRIMER CORTE EVALUATIVO Sem. 9 LECCIÓN PARCIAL Individual Bloqueada
-UID:1bdef563-9df7-4e27-b196-5353752bd61a@1bde.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea EVALUACION 01 CORTE 01 Sem. 12 LECCIONES FRECUENTES Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 11/01/2027 00:00\n⏰ Cierre: 17/01/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
-DTEND:20270117T050000Z
-DTSTART:20270111T050000Z
-SUMMARY:🔴 [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea EVALUACION 01 CORTE 01 Sem. 12 LECCIONES FRECUENTES Individual
-UID:5376e9a8-b848-4c81-8b8f-bd59fe106cb5@5376.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 1- TEMAS 3 y 4 Sem. 5 TAREAS Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 23/11/2026 00:00\n⏰ Cierre: 29/11/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20261130T045500Z
-DTSTART:20261123T050000Z
-SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 1- TEMAS 3 y 4 Sem. 5 TAREAS Individual Bloqueada
-UID:a0710a96-d90c-4b99-b2fc-b0caa0036adf@a071.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SUMMATIVE ASSESSMENT UNITS 7-8 Sem. 17 LECCIÓN PARCIAL\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 15/02/2027 00:00\n⏰ Cierre: 21/02/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
-DTEND:20270221T050000Z
-DTSTART:20270215T050000Z
-SUMMARY:🔴 [INGLES III] Cuestionario SUMMATIVE ASSESSMENT UNITS 7-8 Sem. 17 LECCIÓN PARCIAL
-UID:8b38f303-10e9-4cc9-8735-0206a5b6c899@8b38.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Tarea GESTIÓN EN EL AULA 1: POSSESSIVE ADJECTIVES Sem. 2 PRÁCTICAS EN CLASE Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 07/11/2026 10:30\n⏰ Cierre: 11/11/2026 13:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
-DTEND:20261111T180000Z
-DTSTART:20261107T153000Z
-SUMMARY:🟢 [10.00 de 10] [INGLES III] Tarea GESTIÓN EN EL AULA 1: POSSESSIVE ADJECTIVES Sem. 2 PRÁCTICAS EN CLASE Individual Bloqueada
-UID:c1cd7d97-0db9-4285-a6f0-4a520694a07e@c1cd.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea PRACTICA EXPERIMENTAL 4- UNIDAD 4 Sem. 15 PRÁCTICA EXPERIMENTAL Grupal\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 01/02/2027 00:00\n⏰ Cierre: 07/02/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20270207T050000Z
-DTSTART:20270201T050000Z
-SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea PRACTICA EXPERIMENTAL 4- UNIDAD 4 Sem. 15 PRÁCTICA EXPERIMENTAL Grupal
-UID:381bc781-4f5d-4db0-bcb5-7ea498cc2a8c@381b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea Instalación y Administración de Ubuntu Sem. 15 PRÁCTICAS EN CLASE Individual Formativa (Autoevaluación)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 01/02/2027 00:00\n⏰ Cierre: 07/02/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
-DTEND:20270207T050000Z
-DTSTART:20270201T050000Z
-SUMMARY:🔴 [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea Instalación y Administración de Ubuntu Sem. 15 PRÁCTICAS EN CLASE Individual Formativa (Autoevaluación)
-UID:fd726c9b-95a3-40e5-88e2-79cd9d09e482@fd72.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea EVALUACIÓN FRECUENTE Sem. 5 LECCIONES FRECUENTES Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 7.01 de 10\n🚀 Apertura: 24/11/2026 00:00\n⏰ Cierre: 24/11/2026 21:45\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20261125T024500Z
-DTSTART:20261124T050000Z
-SUMMARY:🟢 [7.01 de 10] [CÁLCULO INTEGRAL] Tarea EVALUACIÓN FRECUENTE Sem. 5 LECCIONES FRECUENTES Individual Bloqueada
-UID:a6899f1f-66e6-4508-90e5-df404c5a1799@a689.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Tarea TRABAJO AUTÓNOMO 3: READINGS 1-6 (LEEVO) Sem. 7 TAREAS Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 8.00 de 10\n🚀 Apertura: 12/12/2026 10:30\n⏰ Cierre: 20/12/2026 11:30\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
-DTEND:20261220T163000Z
-DTSTART:20261212T153000Z
-SUMMARY:🟢 [8.00 de 10] [INGLES III] Tarea TRABAJO AUTÓNOMO 3: READINGS 1-6 (LEEVO) Sem. 7 TAREAS Individual Bloqueada
-UID:536c9955-ca9f-488b-af84-608ae4cacae7@536c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SELF-ASSESSMENT: UNIT 1 Sem. 2 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 07/11/2026 10:30\n⏰ Cierre: 11/11/2026 13:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
-DTEND:20261111T180000Z
-DTSTART:20261107T153000Z
-SUMMARY:🟢 [9.00 de 10] [INGLES III] Cuestionario SELF-ASSESSMENT: UNIT 1 Sem. 2 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)
-UID:c4fe2717-225e-4f6e-9e5b-259f0aae3f08@c4fe.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Cuestionario EVALUACIÓN FORMATIVA DE CONOCIMIENTOS 1 Sem. 3 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 09/11/2026 00:00\n⏰ Cierre: 18/11/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
-DTEND:20261119T045900Z
-DTSTART:20261109T050000Z
-SUMMARY:🟢 [9.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Cuestionario EVALUACIÓN FORMATIVA DE CONOCIMIENTOS 1 Sem. 3 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)
-UID:33785e7f-9f5b-4f41-b9cb-e4fb2e94dc17@3378.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SELF-ASSESSMENT: UNIT 5 Sem. 10 LECCIONES FRECUENTES Formativa (Autoevaluación)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 02/01/2027 10:30\n⏰ Cierre: 06/01/2027 13:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
-DTEND:20270106T180000Z
-DTSTART:20270102T153000Z
-SUMMARY:🔴 [INGLES III] Cuestionario SELF-ASSESSMENT: UNIT 5 Sem. 10 LECCIONES FRECUENTES Formativa (Autoevaluación)
-UID:bfb53422-d7fa-4c22-973b-49fb313a5c9e@bfb5.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 07/03/2027 18:00\n⏰ Cierre: 07/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
-DTEND:20270307T230000Z
-DTSTART:20270307T230000Z
-SUMMARY:🔴 [FUNDAMENTOS DE BASE DE DATOS] Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)
-UID:f2c7190f-ae17-4503-8aa6-80c29174e996@f2c7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea TALLER EJERCICIOS ALGORITMOS Sem. 1 TALLERES Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 26/10/2026 00:00\n⏰ Cierre: 12/11/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20261113T045500Z
-DTSTART:20261026T050000Z
-SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea TALLER EJERCICIOS ALGORITMOS Sem. 1 TALLERES Individual Bloqueada
-UID:d70c905e-3f8e-4c6c-a51b-f0765465d281@d70c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Tarea EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final) Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 07/03/2027 00:00\n⏰ Cierre: 07/03/2027 22:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
-DTEND:20270308T030000Z
-DTSTART:20270307T050000Z
-SUMMARY:🔴 [INGLES III] Tarea EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final) Individual
-UID:e342821e-be43-421d-b8b7-3a79551a84ae@e342.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Tarea TAREA SEMANA 6 Sem. 6 TAREAS Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 30/11/2026 00:00\n⏰ Cierre: 13/12/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
-DTEND:20261214T045900Z
-DTSTART:20261130T050000Z
-SUMMARY:🟢 [10.00 de 10] [SISTEMAS ELECTRÓNICOS DIGITALES] Tarea TAREA SEMANA 6 Sem. 6 TAREAS Individual Bloqueada
-UID:394640a7-7b2f-4cfa-ad0e-daf8472da474@3946.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea Practica Experimental UInidad 01 Sem. 4 PRÁCTICA EXPERIMENTAL Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 16/11/2026 00:00\n⏰ Cierre: 24/11/2026 23:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
-DTEND:20261125T040000Z
-DTSTART:20261116T050000Z
-SUMMARY:🟢 [9.00 de 10] [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea Practica Experimental UInidad 01 Sem. 4 PRÁCTICA EXPERIMENTAL Individual Bloqueada
-UID:79884884-c2f6-48e6-b215-2584925bf28d@7988.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Tarea Presentación del proyecto del semestre Sem. 6 TALLERES Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 30/11/2026 00:00\n⏰ Cierre: 05/12/2026 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
-DTEND:20261205T050000Z
-DTSTART:20261130T050000Z
-SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Tarea Presentación del proyecto del semestre Sem. 6 TALLERES Grupal Bloqueada
-UID:58bf2f1b-8244-4246-98ba-7187b0819e2d@58bf.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 07/03/2027 18:00\n⏰ Cierre: 07/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
-DTEND:20270307T230000Z
-DTSTART:20270307T230000Z
-SUMMARY:🔴 [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)
-UID:32152e09-64ae-49f0-8402-b9de3196d59c@3215.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Tarea Taller en clase sobre tipos de datos Sem. 3 TALLERES Grupal Bloqueada Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 09/11/2026 00:00\n⏰ Cierre: 20/11/2026 08:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
-DTEND:20261120T135900Z
-DTSTART:20261109T050000Z
-SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Tarea Taller en clase sobre tipos de datos Sem. 3 TALLERES Grupal Bloqueada Formativa (Autoevaluación)
-UID:d740a514-4f6a-4753-b852-dc6818e563a1@d740.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea EVALUACION PARCIAL - CORTE 1 Sem. 9 LECCIÓN PARCIAL Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.58 de 10\n🚀 Apertura: 24/12/2026 20:05\n⏰ Cierre: 25/12/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20261226T045500Z
-DTSTART:20261225T010500Z
-SUMMARY:🟢 [9.58 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea EVALUACION PARCIAL - CORTE 1 Sem. 9 LECCIÓN PARCIAL Individual Bloqueada
-UID:2d3fae55-7697-4934-b3c9-3ec2ac6a2149@2d3f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 2- TEMA 1 Sem. 6 PRÁCTICAS EN CLASE Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 30/11/2026 00:00\n⏰ Cierre: 11/12/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20261212T045500Z
-DTSTART:20261130T050000Z
-SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 2- TEMA 1 Sem. 6 PRÁCTICAS EN CLASE Individual Bloqueada
-UID:5882b8cc-a7c1-496b-b602-5dfaa5b54cec@5882.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Tarea Códigos Binarios (BCD\, ASCII\, GRAY) Sem. 3 TAREAS Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 09/11/2026 00:00\n⏰ Cierre: 15/11/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
-DTEND:20261116T045900Z
-DTSTART:20261109T050000Z
-SUMMARY:🟢 [10.00 de 10] [SISTEMAS ELECTRÓNICOS DIGITALES] Tarea Códigos Binarios (BCD\, ASCII\, GRAY) Sem. 3 TAREAS Individual Bloqueada
-UID:55b77ade-5247-4ccd-8084-d21db924a5e8@55b7.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea TALLER 1 Sem. 10 TALLERES Grupal\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 28/12/2026 00:00\n⏰ Cierre: 03/01/2027 23:58\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
 DTEND:20270104T045800Z
 DTSTART:20261228T050000Z
 SUMMARY:🔴 [CÁLCULO INTEGRAL] Tarea TALLER 1 Sem. 10 TALLERES Grupal
-UID:e6ec5114-3838-44ea-b923-768e07a95aed@e6ec.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea LECCIÓN PARCIAL 1 Sem. 9 LECCIÓN PARCIAL Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 21/12/2026 00:00\n⏰ Cierre: 22/12/2026 21:30\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20261223T023000Z
-DTSTART:20261221T050000Z
-SUMMARY:🟢 [10.00 de 10] [CÁLCULO INTEGRAL] Tarea LECCIÓN PARCIAL 1 Sem. 9 LECCIÓN PARCIAL Individual Bloqueada
-UID:85c73754-59e1-46c4-a4dd-3ce56d7ae23a@85c7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 14/03/2027 18:00\n⏰ Cierre: 14/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
-DTEND:20270314T230000Z
-DTSTART:20270314T230000Z
-SUMMARY:🔴 [SISTEMAS ELECTRÓNICOS DIGITALES] Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)
-UID:56ee7f9f-5ab5-49b2-be7c-fcbb0ab2e5d8@56ee.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea PRACTICA EXPERIMENTAL 3- UNIDAD 3 Sem. 12 PRÁCTICA EXPERIMENTAL Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 11/01/2027 00:00\n⏰ Cierre: 17/01/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20270117T050000Z
-DTSTART:20270111T050000Z
-SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea PRACTICA EXPERIMENTAL 3- UNIDAD 3 Sem. 12 PRÁCTICA EXPERIMENTAL Individual
-UID:5140341d-c176-496b-82d8-bf3beaaa4794@5140.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Cuestionario EVALUACIÓN SUMATIVA DE CONOCIMIENTOS Sem. 7 LECCIONES FRECUENTES Bloqueado\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 10/12/2026 00:00\n⏰ Cierre: 13/12/2026 22:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
-DTEND:20261214T035900Z
-DTSTART:20261210T050000Z
-SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Cuestionario EVALUACIÓN SUMATIVA DE CONOCIMIENTOS Sem. 7 LECCIONES FRECUENTES Bloqueado
-UID:08a4352f-75d4-4446-8443-8cf037d4e3f6@08a4.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 3- TEMAS 3 Y 4 Sem. 14 PRÁCTICAS EN CLASE Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 25/01/2027 00:00\n⏰ Cierre: 31/01/2027 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20270201T045500Z
-DTSTART:20270125T050000Z
-SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 3- TEMAS 3 Y 4 Sem. 14 PRÁCTICAS EN CLASE Individual
-UID:088f4c77-652a-487c-952b-d0b96190f3ac@088f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea EVALUACION PARCIAL CORTE 2 Sem. 17 LECCIÓN PARCIAL Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 15/02/2027 00:00\n⏰ Cierre: 21/02/2027 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20270222T045500Z
-DTSTART:20270215T050000Z
-SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea EVALUACION PARCIAL CORTE 2 Sem. 17 LECCIÓN PARCIAL Individual
-UID:767e506c-f3db-4bec-8a68-ab8c94bc8360@767e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea INTEGRACIÓN POR PARTES Sem. 6 TAREAS Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 30/11/2026 00:00\n⏰ Cierre: 06/12/2026 23:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20261207T040000Z
-DTSTART:20261130T050000Z
-SUMMARY:🟢 [10.00 de 10] [CÁLCULO INTEGRAL] Tarea INTEGRACIÓN POR PARTES Sem. 6 TAREAS Individual Bloqueada
-UID:2224bc83-f787-4217-8160-c691cdaddd80@2224.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea Longitud del arco de una curva plana Sem. 16 TAREAS Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 08/02/2027 00:00\n⏰ Cierre: 14/02/2027 23:50\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20270215T045000Z
-DTSTART:20270208T050000Z
-SUMMARY:🔴 [CÁLCULO INTEGRAL] Tarea Longitud del arco de una curva plana Sem. 16 TAREAS Individual
-UID:505a1954-ce89-456d-b556-b83ce6998909@505a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SELF-ASSESSMENT: UNIT 6 Sem. 11 LECCIONES FRECUENTES Formativa (Autoevaluación)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 04/01/2027 00:00\n⏰ Cierre: 10/01/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
-DTEND:20270110T050000Z
-DTSTART:20270104T050000Z
-SUMMARY:🔴 [INGLES III] Cuestionario SELF-ASSESSMENT: UNIT 6 Sem. 11 LECCIONES FRECUENTES Formativa (Autoevaluación)
-UID:e47cff5e-18c1-4015-bc4f-5de5e43d2857@e47c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Cuestionario EVALUACIÓN FORMATIVA DE CONOCIMIENTOS 4 Sem. 16 LECCIONES FRECUENTES Formativa (Autoevaluación)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 08/02/2027 00:00\n⏰ Cierre: 14/02/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
-DTEND:20270214T050000Z
-DTSTART:20270208T050000Z
-SUMMARY:🔴 [FUNDAMENTOS DE BASE DE DATOS] Cuestionario EVALUACIÓN FORMATIVA DE CONOCIMIENTOS 4 Sem. 16 LECCIONES FRECUENTES Formativa (Autoevaluación)
-UID:76e97c57-a99b-4f3b-9e82-4e3173778a34@76e9.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea PRUEBA DE DIAGNÓSTICO Sem. 1 LECCIONES FRECUENTES Individual Bloqueada Diagnóstico\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 26/10/2026 00:00\n⏰ Cierre: 12/11/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20261113T045500Z
-DTSTART:20261026T050000Z
-SUMMARY:🟢 [9.00 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea PRUEBA DE DIAGNÓSTICO Sem. 1 LECCIONES FRECUENTES Individual Bloqueada Diagnóstico
-UID:b0508560-1d7e-42c8-b424-ec2856aef68a@b050.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea PRÁCTICA EXPERIMENTAL 2. Integración de funciones trigonométricas. Sem. 7 PRÁCTICA EXPERIMENTAL Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 8.00 de 10\n🚀 Apertura: 07/12/2026 00:00\n⏰ Cierre: 09/12/2026 21:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20261210T020000Z
-DTSTART:20261207T050000Z
-SUMMARY:🟢 [8.00 de 10] [CÁLCULO INTEGRAL] Tarea PRÁCTICA EXPERIMENTAL 2. Integración de funciones trigonométricas. Sem. 7 PRÁCTICA EXPERIMENTAL Grupal Bloqueada
-UID:0a027a1d-1a98-4d4e-911d-9c3881b18694@0a02.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Cuestionario LECCIÓN FRECUENTE 2 Sem. 13 LECCIONES FRECUENTES Formativa (Autoevaluación)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 18/01/2027 00:00\n⏰ Cierre: 24/01/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20270124T050000Z
-DTSTART:20270118T050000Z
-SUMMARY:🔴 [CÁLCULO INTEGRAL] Cuestionario LECCIÓN FRECUENTE 2 Sem. 13 LECCIONES FRECUENTES Formativa (Autoevaluación)
-UID:3610dc03-de3c-4b34-97ae-83ef3b887da9@3610.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea EVALUACION CORTE 02 Sem. 17 LECCIÓN PARCIAL Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 15/02/2027 00:00\n⏰ Cierre: 21/02/2027 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
-DTEND:20270222T045900Z
-DTSTART:20270215T050000Z
-SUMMARY:🔴 [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea EVALUACION CORTE 02 Sem. 17 LECCIÓN PARCIAL Individual
-UID:568455c5-6772-42a8-aa09-2785fa1ff914@5684.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 07/03/2027 18:00\n⏰ Cierre: 07/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20270307T230000Z
-DTSTART:20270307T230000Z
-SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)
-UID:af1a52a4-c912-4e94-aa57-b19f2890edc6@af1a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea PRÁCTICA EXPERIMENTAL 1. Reglas de integración de funciones Sem. 3 PRÁCTICA EXPERIMENTAL Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.40 de 10\n🚀 Apertura: 09/11/2026 00:00\n⏰ Cierre: 17/11/2026 23:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20261118T040000Z
-DTSTART:20261109T050000Z
-SUMMARY:🟢 [9.40 de 10] [CÁLCULO INTEGRAL] Tarea PRÁCTICA EXPERIMENTAL 1. Reglas de integración de funciones Sem. 3 PRÁCTICA EXPERIMENTAL Grupal Bloqueada
-UID:38f450a2-ff6f-46b1-a4a5-c48c5cef9d5d@38f4.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Tarea GESTION EN EL AULA 2: PREPOSITIONS OF PLACE Sem. 4 PRÁCTICAS EN CLASE Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 21/11/2026 10:30\n⏰ Cierre: 25/11/2026 13:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
-DTEND:20261125T180000Z
-DTSTART:20261121T153000Z
-SUMMARY:🟢 [10.00 de 10] [INGLES III] Tarea GESTION EN EL AULA 2: PREPOSITIONS OF PLACE Sem. 4 PRÁCTICAS EN CLASE Individual Bloqueada
-UID:7550fd0f-afdb-432a-9e28-647ba5f8cbba@7550.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Tarea DESARROLLO DE TALLER DE CARDINALIDADES Sem. 7 TALLERES Grupal Bloqueada Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 09/12/2026 00:00\n⏰ Cierre: 10/12/2026 08:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
-DTEND:20261210T135900Z
-DTSTART:20261209T050000Z
-SUMMARY:🟢 [9.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Tarea DESARROLLO DE TALLER DE CARDINALIDADES Sem. 7 TALLERES Grupal Bloqueada Formativa (Autoevaluación)
-UID:fa789602-4b54-45ec-98d0-0338853bca78@fa78.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 14/03/2027 18:00\n⏰ Cierre: 14/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
-DTEND:20270314T230000Z
-DTSTART:20270314T230000Z
-SUMMARY:🔴 [FUNDAMENTOS DE BASE DE DATOS] Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)
-UID:f133e185-2c31-4c62-97ba-d2a8a0f2a322@f133.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Tarea TRABAJO AUTÓNOMO 1: PRESENT SIMPLE and WH-QUESTION Sem. 3 TAREAS Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 14/11/2026 10:30\n⏰ Cierre: 18/11/2026 13:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
-DTEND:20261118T180000Z
-DTSTART:20261114T153000Z
-SUMMARY:🟢 [10.00 de 10] [INGLES III] Tarea TRABAJO AUTÓNOMO 1: PRESENT SIMPLE and WH-QUESTION Sem. 3 TAREAS Individual Bloqueada
-UID:911b1682-fd56-4909-9f5d-b0607500e6af@911b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea Instalación y Administración de Linux Sem. 14 PRÁCTICAS EN CLASE Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 25/01/2027 00:00\n⏰ Cierre: 31/01/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
-DTEND:20270131T050000Z
-DTSTART:20270125T050000Z
-SUMMARY:🔴 [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea Instalación y Administración de Linux Sem. 14 PRÁCTICAS EN CLASE Individual
-UID:e436ee52-15fa-4db4-b076-3212f24529c6@e436.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 14/03/2027 18:00\n⏰ Cierre: 14/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20270314T230000Z
-DTSTART:20270314T230000Z
-SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)
-UID:35607abb-069b-4a7b-a88d-708e2f4146cb@3560.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Tarea EVALUACION FRECUENTE Sem. 5 LECCIONES FRECUENTES Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 23/11/2026 15:47\n⏰ Cierre: 29/11/2026 23:47\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
-DTEND:20261130T044700Z
-DTSTART:20261123T204700Z
-SUMMARY:🟢 [10.00 de 10] [SISTEMAS ELECTRÓNICOS DIGITALES] Tarea EVALUACION FRECUENTE Sem. 5 LECCIONES FRECUENTES Individual Bloqueada
-UID:1c9de6ba-b0d9-4b0d-b5cb-6c76e38945e1@1c9d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Cuestionario EVALUACIÓN PARCIAL CORTE I Sem. 9 LECCIÓN PARCIAL Bloqueado\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 16/12/2026 00:00\n⏰ Cierre: 16/12/2026 22:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
-DTEND:20261217T030000Z
-DTSTART:20261216T050000Z
-SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Cuestionario EVALUACIÓN PARCIAL CORTE I Sem. 9 LECCIÓN PARCIAL Bloqueado
-UID:4a49bc27-2c73-47ea-bb6a-ba99150f221f@4a49.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea ACTIVE DIRECTORY Y GPO Sem. 6 TALLERES Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 30/11/2026 00:00\n⏰ Cierre: 06/12/2026 23:30\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
-DTEND:20261207T043000Z
-DTSTART:20261130T050000Z
-SUMMARY:🟢 [9.00 de 10] [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea ACTIVE DIRECTORY Y GPO Sem. 6 TALLERES Individual Bloqueada
-UID:7eaf4553-54db-4a55-86be-da8f28813c7a@7eaf.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea Propiedades de las integrales indefinidas Sem. 1 TAREAS Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 7.01 de 10\n🚀 Apertura: 26/10/2026 00:00\n⏰ Cierre: 03/11/2026 05:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20261103T100000Z
-DTSTART:20261026T050000Z
-SUMMARY:🟢 [7.01 de 10] [CÁLCULO INTEGRAL] Tarea Propiedades de las integrales indefinidas Sem. 1 TAREAS Individual Bloqueada
-UID:abd88b32-fd16-48bc-9649-9dbf0f6fc5fe@abd8.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SUMMATIVE ASSESSMENT UNITS 5-6 Sem. 12 LECCIÓN PARCIAL\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 11/01/2027 00:00\n⏰ Cierre: 17/01/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
-DTEND:20270117T050000Z
-DTSTART:20270111T050000Z
-SUMMARY:🔴 [INGLES III] Cuestionario SUMMATIVE ASSESSMENT UNITS 5-6 Sem. 12 LECCIÓN PARCIAL
-UID:9cce24d8-157b-47fb-9b1e-3755f72046b4@9cce.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea Reglas de Integraciones directas Sem. 2 TAREAS Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 09/11/2026 00:00\n⏰ Cierre: 16/11/2026 17:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20261116T220000Z
-DTSTART:20261109T050000Z
-SUMMARY:🟢 [10.00 de 10] [CÁLCULO INTEGRAL] Tarea Reglas de Integraciones directas Sem. 2 TAREAS Individual Bloqueada
-UID:0d76fd0e-ae54-48b8-9519-f19af59b5be7@0d76.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Cuestionario EVALUACION AD Sem. 6 LECCIONES FRECUENTES Bloqueado\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 30/11/2026 00:00\n⏰ Cierre: 04/12/2026 21:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
-DTEND:20261205T020000Z
-DTSTART:20261130T050000Z
-SUMMARY:🟢 [10.00 de 10] [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Cuestionario EVALUACION AD Sem. 6 LECCIONES FRECUENTES Bloqueado
-UID:5a91342a-55a5-4152-8d8f-718b81f2b797@5a91.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 14/03/2027 18:00\n⏰ Cierre: 14/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
-DTEND:20270314T230000Z
-DTSTART:20270314T230000Z
-SUMMARY:🔴 [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)
-UID:d1d83593-16bc-4074-8653-8670d1b4f01c@d1d8.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea MINI-PROYECTO- EXPOSICION Y EVIDENCIA DE TRABAJO Sem. 16 EXPOSICIONES Grupal Formativa (Autoevaluación)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 08/02/2027 00:00\n⏰ Cierre: 14/02/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20270214T230000Z
-DTSTART:20270208T050000Z
-SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea MINI-PROYECTO- EXPOSICION Y EVIDENCIA DE TRABAJO Sem. 16 EXPOSICIONES Grupal Formativa (Autoevaluación)
-UID:9e7fe752-b34e-45a0-9dc6-69c712a19e05@9e7f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea EXPOSICIÓN 2 Volumen de un sólido Sem. 14 EXPOSICIONES Grupal\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 25/01/2027 00:00\n⏰ Cierre: 31/01/2027 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20270201T045900Z
-DTSTART:20270125T050000Z
-SUMMARY:🔴 [CÁLCULO INTEGRAL] Tarea EXPOSICIÓN 2 Volumen de un sólido Sem. 14 EXPOSICIONES Grupal
-UID:4cbe6f01-0c0e-4673-a0cb-9a998af421ea@4cbe.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea EJERCICIOS PROPUESTOS . ALGORITMOS Sem. 2 TAREAS Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 02/11/2026 00:00\n⏰ Cierre: 15/11/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20261116T045500Z
-DTSTART:20261102T050000Z
-SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea EJERCICIOS PROPUESTOS . ALGORITMOS Sem. 2 TAREAS Grupal Bloqueada
-UID:1a0ab188-539a-4af3-8e15-20630ee3ce5a@1a0a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea Actividad Unidad 01 Tema 01 Sem. 1 TALLERES Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 8.00 de 10\n🚀 Apertura: 26/10/2026 00:00\n⏰ Cierre: 08/11/2026 23:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
-DTEND:20261109T040000Z
-DTSTART:20261026T050000Z
-SUMMARY:🟢 [8.00 de 10] [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea Actividad Unidad 01 Tema 01 Sem. 1 TALLERES Individual Bloqueada
-UID:0c1ac899-2a77-4320-8d25-c7c1e1846431@0c1a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea Implementar Entorno Virtual Sem. 11 PRÁCTICAS FUERA DE CLASE Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 04/01/2027 00:00\n⏰ Cierre: 10/01/2027 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
-DTEND:20270111T045900Z
-DTSTART:20270104T050000Z
-SUMMARY:🔴 [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea Implementar Entorno Virtual Sem. 11 PRÁCTICAS FUERA DE CLASE Individual
-UID:cb0864b8-e92a-480e-8ae5-4f168b1ecb21@cb08.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea PRUEBA DE DIAGNÓSTICO Sem. 1 PRÁCTICAS EN CLASE Individual Bloqueada Diagnóstico\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 6.00 de 10\n🚀 Apertura: 27/10/2026 15:41\n⏰ Cierre: 27/10/2026 22:30\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20261028T033000Z
-DTSTART:20261027T204100Z
-SUMMARY:🟢 [6.00 de 10] [CÁLCULO INTEGRAL] Tarea PRUEBA DE DIAGNÓSTICO Sem. 1 PRÁCTICAS EN CLASE Individual Bloqueada Diagnóstico
-UID:058c0391-dc7d-4795-ac8d-eef77932244f@058c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea AUTOEVALUACIÓN Sem. 6 PRÁCTICAS FUERA DE CLASE Individual Bloqueada Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 03/12/2026 00:00\n⏰ Cierre: 06/12/2026 23:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20261207T040000Z
-DTSTART:20261203T050000Z
-SUMMARY:🟢 [10.00 de 10] [CÁLCULO INTEGRAL] Tarea AUTOEVALUACIÓN Sem. 6 PRÁCTICAS FUERA DE CLASE Individual Bloqueada Formativa (Autoevaluación)
-UID:37234bee-cd50-46fc-bb9c-aea56432e0b3@3723.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 2- TEMA 3 Sem. 10 PRÁCTICAS EN CLASE Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 28/12/2026 00:00\n⏰ Cierre: 03/01/2027 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20270104T045500Z
-DTSTART:20261228T050000Z
-SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 2- TEMA 3 Sem. 10 PRÁCTICAS EN CLASE Individual
-UID:b1ebd782-dd02-4b68-a0fa-815ab6fcd5f3@b1eb.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Tarea Diagnóstico de un sistema real Sem. 1 PRÁCTICAS EN CLASE Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 26/10/2026 00:00\n⏰ Cierre: 01/11/2026 10:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
-DTEND:20261101T150000Z
-DTSTART:20261026T050000Z
-SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Tarea Diagnóstico de un sistema real Sem. 1 PRÁCTICAS EN CLASE Individual Bloqueada
-UID:3f7dc340-5377-467a-bf75-c63ebac33979@3f7d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea Eva. AD Sem. 6 LECCIONES FRECUENTES Individual Bloqueada Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 30/11/2026 00:00\n⏰ Cierre: 06/12/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
-DTEND:20261207T045900Z
-DTSTART:20261130T050000Z
-SUMMARY:🟢 [9.00 de 10] [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea Eva. AD Sem. 6 LECCIONES FRECUENTES Individual Bloqueada Formativa (Autoevaluación)
-UID:c1d2da3a-bcba-480b-9754-10234e5f87d6@c1d2.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Tarea Exploración y operación básica de un SGBD real Sem. 2 PRÁCTICA EXPERIMENTAL Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 02/11/2026 00:00\n⏰ Cierre: 08/11/2026 11:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
-DTEND:20261108T160000Z
-DTSTART:20261102T050000Z
-SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Tarea Exploración y operación básica de un SGBD real Sem. 2 PRÁCTICA EXPERIMENTAL Individual Bloqueada
-UID:69d15707-dddb-43d5-ac66-4676820adc5a@69d1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SELF-ASSESSMENT: UNIT 4 Sem. 7 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 12/12/2026 10:30\n⏰ Cierre: 16/12/2026 22:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
-DTEND:20261217T030000Z
-DTSTART:20261212T153000Z
-SUMMARY:🟢 [9.00 de 10] [INGLES III] Cuestionario SELF-ASSESSMENT: UNIT 4 Sem. 7 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)
-UID:b94dbce3-b213-4eb9-95a2-201d530ca557@b94d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea EVALUACIÓN SUMATIVA Sem. 13 LECCIONES FRECUENTES Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 18/01/2027 00:00\n⏰ Cierre: 24/01/2027 23:30\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20270125T043000Z
-DTSTART:20270118T050000Z
-SUMMARY:🔴 [CÁLCULO INTEGRAL] Tarea EVALUACIÓN SUMATIVA Sem. 13 LECCIONES FRECUENTES Individual
-UID:1c6e1c9d-5a61-4fc4-a8e9-80cf4aa40395@1c6e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea PRÁCTICA EXPERIMENTAL 4. Volumen de un sólido de rotación por el método de capas cilíndricas Sem. 15 PRÁCTICA EXPERIMENTAL Grupal\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 01/02/2027 00:00\n⏰ Cierre: 07/02/2027 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20270208T045900Z
-DTSTART:20270201T050000Z
-SUMMARY:🔴 [CÁLCULO INTEGRAL] Tarea PRÁCTICA EXPERIMENTAL 4. Volumen de un sólido de rotación por el método de capas cilíndricas Sem. 15 PRÁCTICA EXPERIMENTAL Grupal
-UID:520139ba-806a-4642-b14a-0523ea6cd81a@5201.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Tarea TRABAJO AUTÓNOMO 2: GROUP WORK / My Favorite Subject in the University Sem. 6 TAREAS Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 05/12/2026 08:30\n⏰ Cierre: 05/12/2026 14:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
-DTEND:20261205T190000Z
-DTSTART:20261205T133000Z
-SUMMARY:🟢 [9.00 de 10] [INGLES III] Tarea TRABAJO AUTÓNOMO 2: GROUP WORK / My Favorite Subject in the University Sem. 6 TAREAS Grupal Bloqueada
-UID:d8f05ba3-9706-490c-aa9b-43e78aa5f858@d8f0.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Tarea Primera revisión del proyecto: propuesta y arquitectura inicial Sem. 4 PROYECTOS Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.50 de 10\n🚀 Apertura: 16/11/2026 00:00\n⏰ Cierre: 22/11/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
-DTEND:20261123T045900Z
-DTSTART:20261116T050000Z
-SUMMARY:🟢 [9.50 de 10] [FUNDAMENTOS DE BASE DE DATOS] Tarea Primera revisión del proyecto: propuesta y arquitectura inicial Sem. 4 PROYECTOS Grupal Bloqueada
-UID:8282bddb-8943-4dec-8d5e-ff1ad2aeee10@8282.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea EVALUACION FRECUENTE- ESTRUCTURA DE DATOS Y MODULARIDAD Sem. 11 LECCIONES FRECUENTES Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 28/12/2026 00:00\n⏰ Cierre: 31/12/2026 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20261231T050000Z
-DTSTART:20261228T050000Z
-SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea EVALUACION FRECUENTE- ESTRUCTURA DE DATOS Y MODULARIDAD Sem. 11 LECCIONES FRECUENTES Individual
-UID:93e2ceb3-00d2-42f3-bd83-46780849f634@93e2.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Tarea evaluación parcial Sem. 7 LECCIÓN PARCIAL Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 3.00 de 10\n🚀 Apertura: 07/12/2026 15:46\n⏰ Cierre: 12/12/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
-DTEND:20261213T045500Z
-DTSTART:20261207T204600Z
-SUMMARY:🟢 [3.00 de 10] [SISTEMAS ELECTRÓNICOS DIGITALES] Tarea evaluación parcial Sem. 7 LECCIÓN PARCIAL Individual Bloqueada
-UID:d9bbfbbd-c22a-4ba7-9044-5072027c151d@d9bb.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 07/03/2027 18:00\n⏰ Cierre: 07/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
-DTEND:20270307T230000Z
-DTSTART:20270307T230000Z
-SUMMARY:🔴 [SISTEMAS ELECTRÓNICOS DIGITALES] Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)
-UID:d666a049-f504-47d3-a8b6-7033c8d6fb93@d666.org
+UID:cd748284-4fcd-460d-99b9-fc4a1f8bf82c@cd74.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea PRUEBA DIAGNÓSTICA Sem. 1 LECCIONES FRECUENTES Individual Bloqueada Diagnóstico\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 8.00 de 10\n🚀 Apertura: 26/10/2026 00:00\n⏰ Cierre: 30/10/2026 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
 DTEND:20261030T050000Z
 DTSTART:20261026T050000Z
 SUMMARY:🟢 [8.00 de 10] [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea PRUEBA DIAGNÓSTICA Sem. 1 LECCIONES FRECUENTES Individual Bloqueada Diagnóstico
-UID:fb09c9f0-31c3-45b4-aa4a-1ddbca61970f@fb09.org
+UID:ccbd9aa5-de70-43a0-ae39-1d6f586e3ec5@ccbd.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea Práctica Experimental Sem. 7 PRÁCTICA EXPERIMENTAL Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 07/12/2026 00:00\n⏰ Cierre: 13/12/2026 23:58\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
-DTEND:20261214T045800Z
-DTSTART:20261207T050000Z
-SUMMARY:🟢 [9.00 de 10] [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea Práctica Experimental Sem. 7 PRÁCTICA EXPERIMENTAL Grupal Bloqueada
-UID:f8250a68-bdca-413c-a736-4059bc3f6c9d@f825.org
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea EVALUACION PARCIAL - CORTE 1 Sem. 9 LECCIÓN PARCIAL Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.58 de 10\n🚀 Apertura: 24/12/2026 20:05\n⏰ Cierre: 25/12/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20261226T045500Z
+DTSTART:20261225T010500Z
+SUMMARY:🟢 [9.58 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea EVALUACION PARCIAL - CORTE 1 Sem. 9 LECCIÓN PARCIAL Individual Bloqueada
+UID:35e9a40d-1622-4c18-a2bb-831df534df88@35e9.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea Practica Experimental Unidad 03 Sem. 13 PRÁCTICA EXPERIMENTAL Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 18/01/2027 00:00\n⏰ Cierre: 24/01/2027 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
-DTEND:20270125T045900Z
-DTSTART:20270118T050000Z
-SUMMARY:🔴 [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea Practica Experimental Unidad 03 Sem. 13 PRÁCTICA EXPERIMENTAL Individual
-UID:ddae02c5-5d58-44cc-a47b-dd3e5e338ed3@ddae.org
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 14/03/2027 18:00\n⏰ Cierre: 14/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
+DTEND:20270314T230000Z
+DTSTART:20270314T230000Z
+SUMMARY:🔴 [FUNDAMENTOS DE BASE DE DATOS] Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)
+UID:5dcdbcb8-4752-41c3-a815-535f4b11efae@5dcd.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Tarea TALLER DE TRANSFORMACIÓN A MODELO RELACIONAL Sem. 10 TALLERES Individual Formativa (Autoevaluación)\n🏷️ Estado: ENVIADO / POR CALIFICAR\n🚀 Apertura: 28/12/2026 00:00\n⏰ Cierre: 03/01/2027 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
-DTEND:20270104T045900Z
-DTSTART:20261228T050000Z
-SUMMARY:🟡 [FUNDAMENTOS DE BASE DE DATOS] Tarea TALLER DE TRANSFORMACIÓN A MODELO RELACIONAL Sem. 10 TALLERES Individual Formativa (Autoevaluación)
-UID:97297daf-95c8-4527-8255-224e36499616@9729.org
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Cuestionario EVALUACIÓN SUMATIVA DE CONOCIMIENTOS Sem. 7 LECCIONES FRECUENTES Bloqueado\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 10/12/2026 00:00\n⏰ Cierre: 13/12/2026 22:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
+DTEND:20261214T035900Z
+DTSTART:20261210T050000Z
+SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Cuestionario EVALUACIÓN SUMATIVA DE CONOCIMIENTOS Sem. 7 LECCIONES FRECUENTES Bloqueado
+UID:37e7acf5-20ac-4264-b02f-09fd5246fc5a@37e7.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea EVALUACION FRECUIENTE-EJERCICIO Sem. 4 LECCIONES FRECUENTES Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 19/11/2026 19:30\n⏰ Cierre: 21/11/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20261122T045500Z
-DTSTART:20261120T003000Z
-SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea EVALUACION FRECUIENTE-EJERCICIO Sem. 4 LECCIONES FRECUENTES Individual Bloqueada
-UID:2b5b7638-8807-46b2-8fcb-7e305fbb4087@2b5b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Cuestionario EVALUACION DIAGNÓSTICO Sem. 1 LECCIONES FRECUENTES Bloqueado Diagnóstico\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 8.00 de 10\n🚀 Apertura: 26/10/2026 00:00\n⏰ Cierre: 09/11/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
-DTEND:20261110T045900Z
-DTSTART:20261026T050000Z
-SUMMARY:🟢 [8.00 de 10] [SISTEMAS ELECTRÓNICOS DIGITALES] Cuestionario EVALUACION DIAGNÓSTICO Sem. 1 LECCIONES FRECUENTES Bloqueado Diagnóstico
-UID:6da87783-267e-4b1e-8c0f-8664c9147a3a@6da8.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea EXPOSICION - TIPOS DE DATOS Y FUNCIONES PROPIAS C# Sem. 2 EXPOSICIONES Grupal Bloqueada Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 02/11/2026 00:00\n⏰ Cierre: 11/12/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20261212T045500Z
-DTSTART:20261102T050000Z
-SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea EXPOSICION - TIPOS DE DATOS Y FUNCIONES PROPIAS C# Sem. 2 EXPOSICIONES Grupal Bloqueada Formativa (Autoevaluación)
-UID:a10f3417-2e1d-4a05-839b-ef243ac94b2c@a10f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 4- TEMAS 1 Y 2 Sem. 15 TALLERES Grupal\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 01/02/2027 00:00\n⏰ Cierre: 07/02/2027 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20270208T045500Z
-DTSTART:20270201T050000Z
-SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 4- TEMAS 1 Y 2 Sem. 15 TALLERES Grupal
-UID:26fee4db-53c4-427c-b109-3a8b55d32ac7@26fe.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 4- TEMAS 3 Y 4 Sem. 16 EXPOSICIONES Grupal\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 08/02/2027 00:00\n⏰ Cierre: 14/02/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20270214T050000Z
-DTSTART:20270208T050000Z
-SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 4- TEMAS 3 Y 4 Sem. 16 EXPOSICIONES Grupal
-UID:99caedea-e38f-419c-ba47-db82e4c59180@99ca.org
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea PRACTICA EXPERIMENTAL 1- UNIDAD 1 Sem. 3 PRÁCTICA EXPERIMENTAL Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 09/11/2026 00:00\n⏰ Cierre: 15/11/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20261116T045500Z
+DTSTART:20261109T050000Z
+SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea PRACTICA EXPERIMENTAL 1- UNIDAD 1 Sem. 3 PRÁCTICA EXPERIMENTAL Individual Bloqueada
+UID:3237c7f6-fcc8-4cec-9220-18bec7d3d78b@3237.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea EJERCICIOS PROPUESTOS . UNIDAD 2- TEMA 4 Sem. 11 PRÁCTICAS EN CLASE Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 04/01/2027 00:00\n⏰ Cierre: 10/01/2027 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
 DTEND:20270111T045500Z
 DTSTART:20270104T050000Z
 SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea EJERCICIOS PROPUESTOS . UNIDAD 2- TEMA 4 Sem. 11 PRÁCTICAS EN CLASE Individual
-UID:f63920f5-1478-42c7-9624-e882749b7c33@f639.org
+UID:b5b34f80-86e9-4be8-b2dd-fc1c8d7e9898@b5b3.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SELF-ASSESSMENT: UNIT 7 Sem. 14 LECCIONES FRECUENTES Formativa (Autoevaluación)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 25/01/2027 00:00\n⏰ Cierre: 31/01/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
-DTEND:20270131T050000Z
-DTSTART:20270125T050000Z
-SUMMARY:🔴 [INGLES III] Cuestionario SELF-ASSESSMENT: UNIT 7 Sem. 14 LECCIONES FRECUENTES Formativa (Autoevaluación)
-UID:5910d316-df56-470a-9884-765af7aeb608@5910.org
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea EVALUACION FRECUIENTE-EJERCICIO Sem. 4 LECCIONES FRECUENTES Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 19/11/2026 19:30\n⏰ Cierre: 21/11/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20261122T045500Z
+DTSTART:20261120T003000Z
+SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea EVALUACION FRECUIENTE-EJERCICIO Sem. 4 LECCIONES FRECUENTES Individual Bloqueada
+UID:d0d5b927-7df1-4420-97a5-8344ca033466@d0d5.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Tarea GESTIÓN EN EL AULA 3: BOOK UNIT 1-2-3 Sem. 5 PRÁCTICAS EN CLASE Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 28/11/2026 10:30\n⏰ Cierre: 02/12/2026 13:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 3- TEMAS 1 Y 2 Sem. 13 PRÁCTICAS FUERA DE CLASE Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 18/01/2027 00:00\n⏰ Cierre: 24/01/2027 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20270125T045500Z
+DTSTART:20270118T050000Z
+SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 3- TEMAS 1 Y 2 Sem. 13 PRÁCTICAS FUERA DE CLASE Individual
+UID:f7376b7d-bdd1-46aa-9fba-d230baadd920@f737.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Tarea TAREA Conversiones y Aritmética Binaria Sem. 2 TAREAS Individual Bloqueada Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 02/11/2026 00:00\n⏰ Cierre: 15/11/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
+DTEND:20261116T045900Z
+DTSTART:20261102T050000Z
+SUMMARY:🟢 [10.00 de 10] [SISTEMAS ELECTRÓNICOS DIGITALES] Tarea TAREA Conversiones y Aritmética Binaria Sem. 2 TAREAS Individual Bloqueada Formativa (Autoevaluación)
+UID:1cf3cf85-eb02-43ac-8f1a-dbfe9ea312b2@1cf3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Tarea DESARROLLO DE TALLER DE CARDINALIDADES Sem. 7 TALLERES Grupal Bloqueada Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 09/12/2026 00:00\n⏰ Cierre: 10/12/2026 08:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
+DTEND:20261210T135900Z
+DTSTART:20261209T050000Z
+SUMMARY:🟢 [9.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Tarea DESARROLLO DE TALLER DE CARDINALIDADES Sem. 7 TALLERES Grupal Bloqueada Formativa (Autoevaluación)
+UID:93457f3a-e7f5-4cc0-b1cd-5fffb0b0f1dc@9345.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea Implementar Entorno Virtual Sem. 11 PRÁCTICAS FUERA DE CLASE Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 04/01/2027 00:00\n⏰ Cierre: 10/01/2027 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
+DTEND:20270111T045900Z
+DTSTART:20270104T050000Z
+SUMMARY:🔴 [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea Implementar Entorno Virtual Sem. 11 PRÁCTICAS FUERA DE CLASE Individual
+UID:56fcf90f-c8bc-4196-91ee-e9475d2e4465@56fc.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SELF ASSESSMENT UNIT 3 Sem. 5 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 7.00 de 10\n🚀 Apertura: 28/11/2026 10:30\n⏰ Cierre: 02/12/2026 13:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
 DTEND:20261202T180000Z
 DTSTART:20261128T153000Z
-SUMMARY:🟢 [10.00 de 10] [INGLES III] Tarea GESTIÓN EN EL AULA 3: BOOK UNIT 1-2-3 Sem. 5 PRÁCTICAS EN CLASE Individual Bloqueada
-UID:edd2bcbe-cd84-435f-a906-aa495b25eaed@edd2.org
+SUMMARY:🟢 [7.00 de 10] [INGLES III] Cuestionario SELF ASSESSMENT UNIT 3 Sem. 5 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)
+UID:8bb51c8b-d72e-48c0-bfba-e0ce5e61c9e4@8bb5.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Tarea PRÁCTICA UNIDAD 1 Sem. 4 PRÁCTICA EXPERIMENTAL Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 16/11/2026 00:00\n⏰ Cierre: 25/11/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
-DTEND:20261126T045900Z
-DTSTART:20261116T050000Z
-SUMMARY:🟢 [10.00 de 10] [SISTEMAS ELECTRÓNICOS DIGITALES] Tarea PRÁCTICA UNIDAD 1 Sem. 4 PRÁCTICA EXPERIMENTAL Grupal Bloqueada
-UID:c4d2c3e0-ae2a-4828-8791-349ac22deed3@c4d2.org
+DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea Instalación y Administración de Linux Sem. 14 PRÁCTICAS EN CLASE Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 25/01/2027 00:00\n⏰ Cierre: 31/01/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
+DTEND:20270131T050000Z
+DTSTART:20270125T050000Z
+SUMMARY:🔴 [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea Instalación y Administración de Linux Sem. 14 PRÁCTICAS EN CLASE Individual
+UID:ec53f8f3-ec11-4902-9b3f-06c3341e561a@ec53.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea Integración por sustitución simple Sem. 4 TALLERES Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 8.00 de 10\n🚀 Apertura: 16/11/2026 00:00\n⏰ Cierre: 24/11/2026 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20261124T050000Z
-DTSTART:20261116T050000Z
-SUMMARY:🟢 [8.00 de 10] [CÁLCULO INTEGRAL] Tarea Integración por sustitución simple Sem. 4 TALLERES Grupal Bloqueada
-UID:843e2d5d-03e5-41bc-ac02-eb09c4b3cb53@843e.org
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 07/03/2027 18:00\n⏰ Cierre: 07/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20270307T230000Z
+DTSTART:20270307T230000Z
+SUMMARY:🔴 [CÁLCULO INTEGRAL] Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)
+UID:7b2689c9-b0d4-4889-8fd1-ee97fd37aa2b@7b26.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 14/03/2027 18:00\n⏰ Cierre: 14/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20270314T230000Z
-DTSTART:20270314T230000Z
-SUMMARY:🔴 [CÁLCULO INTEGRAL] Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)
-UID:337a538f-d5d8-4e76-9b1f-dd35136dce69@337a.org
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 1- TEMAS 3 y 4 Sem. 5 TAREAS Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 23/11/2026 00:00\n⏰ Cierre: 29/11/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20261130T045500Z
+DTSTART:20261123T050000Z
+SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 1- TEMAS 3 y 4 Sem. 5 TAREAS Individual Bloqueada
+UID:23610158-1320-4d8e-a745-747e43f1be7b@2361.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 2- TEMA 2 Sem. 7 PRÁCTICAS EN CLASE Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 07/12/2026 00:00\n⏰ Cierre: 13/12/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
-DTEND:20261214T045500Z
-DTSTART:20261207T050000Z
-SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 2- TEMA 2 Sem. 7 PRÁCTICAS EN CLASE Individual Bloqueada
-UID:50a7fc7b-2668-4095-a0e5-56e80e1cf05f@50a7.org
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea PRACTICA EN CLASE- FUNCIONES Sem. 10 PRÁCTICAS EN CLASE Individual Formativa (Autoevaluación)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 28/12/2026 00:00\n⏰ Cierre: 03/01/2027 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20270104T045500Z
+DTSTART:20261228T050000Z
+SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea PRACTICA EN CLASE- FUNCIONES Sem. 10 PRÁCTICAS EN CLASE Individual Formativa (Autoevaluación)
+UID:bc287f67-49bc-408a-a452-af2f36dac329@bc28.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Tarea Diseño de esquema de datos de un sistema de información real Sem. 3 TAREAS Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 09/11/2026 00:00\n⏰ Cierre: 15/11/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea LECCIÓN PARCIAL 1 Sem. 9 LECCIÓN PARCIAL Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 21/12/2026 00:00\n⏰ Cierre: 22/12/2026 21:30\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20261223T023000Z
+DTSTART:20261221T050000Z
+SUMMARY:🟢 [10.00 de 10] [CÁLCULO INTEGRAL] Tarea LECCIÓN PARCIAL 1 Sem. 9 LECCIÓN PARCIAL Individual Bloqueada
+UID:67698ca9-9a3c-41e4-99b2-a25beee08751@6769.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 4- TEMAS 3 Y 4 Sem. 16 EXPOSICIONES Grupal\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 08/02/2027 00:00\n⏰ Cierre: 14/02/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20270214T050000Z
+DTSTART:20270208T050000Z
+SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 4- TEMAS 3 Y 4 Sem. 16 EXPOSICIONES Grupal
+UID:ced7a51d-a613-4833-9018-0b98cb3bada0@ced7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Tarea Códigos Binarios (BCD\, ASCII\, GRAY) Sem. 3 TAREAS Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 09/11/2026 00:00\n⏰ Cierre: 15/11/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
 DTEND:20261116T045900Z
 DTSTART:20261109T050000Z
-SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Tarea Diseño de esquema de datos de un sistema de información real Sem. 3 TAREAS Individual Bloqueada
-UID:587f1178-2889-46fa-8e46-64841f86a89e@587f.org
+SUMMARY:🟢 [10.00 de 10] [SISTEMAS ELECTRÓNICOS DIGITALES] Tarea Códigos Binarios (BCD\, ASCII\, GRAY) Sem. 3 TAREAS Individual Bloqueada
+UID:850a2886-5788-498c-a639-2945cd84e65c@850a.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea PRÁCTICA EXPERIMENTAL 3. Aplicaciones Geométricas de la Integral definida Sem. 12 PRÁCTICA EXPERIMENTAL Grupal\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 11/01/2027 00:00\n⏰ Cierre: 17/01/2027 23:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
-DTEND:20270118T040000Z
-DTSTART:20270111T050000Z
-SUMMARY:🔴 [CÁLCULO INTEGRAL] Tarea PRÁCTICA EXPERIMENTAL 3. Aplicaciones Geométricas de la Integral definida Sem. 12 PRÁCTICA EXPERIMENTAL Grupal
-UID:803e0bfd-975a-4bf8-81ce-953b209ec3e9@803e.org
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea Longitud del arco de una curva plana Sem. 16 TAREAS Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 08/02/2027 00:00\n⏰ Cierre: 14/02/2027 23:50\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20270215T045000Z
+DTSTART:20270208T050000Z
+SUMMARY:🔴 [CÁLCULO INTEGRAL] Tarea Longitud del arco de una curva plana Sem. 16 TAREAS Individual
+UID:2f750e73-7c4f-4c77-b1ce-80ebee99a355@2f75.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea Conceptos básicos y clasificación de sistemas operativos Sem. 5 PRÁCTICAS FUERA DE CLASE Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 23/11/2026 00:00\n⏰ Cierre: 29/11/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
-DTEND:20261130T045900Z
-DTSTART:20261123T050000Z
-SUMMARY:🟢 [9.00 de 10] [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea Conceptos básicos y clasificación de sistemas operativos Sem. 5 PRÁCTICAS FUERA DE CLASE Individual Bloqueada
-UID:e5d57d5d-abdc-4bc0-b286-401cead1812c@e5d5.org
+DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea Actividad Unidad 01 Tema 01 Sem. 1 TALLERES Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 8.00 de 10\n🚀 Apertura: 26/10/2026 00:00\n⏰ Cierre: 08/11/2026 23:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
+DTEND:20261109T040000Z
+DTSTART:20261026T050000Z
+SUMMARY:🟢 [8.00 de 10] [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea Actividad Unidad 01 Tema 01 Sem. 1 TALLERES Individual Bloqueada
+UID:111aad0e-64f3-4999-8799-e0c85b4da6c2@111a.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Tarea PRACTICA UNIDAD 2 Sem. 9 PRÁCTICA EXPERIMENTAL Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 21/12/2026 00:00\n⏰ Cierre: 21/12/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
-DTEND:20261222T045900Z
-DTSTART:20261221T050000Z
-SUMMARY:🟢 [10.00 de 10] [SISTEMAS ELECTRÓNICOS DIGITALES] Tarea PRACTICA UNIDAD 2 Sem. 9 PRÁCTICA EXPERIMENTAL Grupal Bloqueada
-UID:c8be4441-06ed-4c65-ab55-aac03ea3c2e9@c8be.org
+DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SELF-ASSESSMENT: UNIT 5 Sem. 10 LECCIONES FRECUENTES Formativa (Autoevaluación)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 02/01/2027 10:30\n⏰ Cierre: 06/01/2027 13:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
+DTEND:20270106T180000Z
+DTSTART:20270102T153000Z
+SUMMARY:🔴 [INGLES III] Cuestionario SELF-ASSESSMENT: UNIT 5 Sem. 10 LECCIONES FRECUENTES Formativa (Autoevaluación)
+UID:2b980604-4838-451d-867d-716680c3c70e@2b98.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Tarea EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso) Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 14/03/2027 00:00\n⏰ Cierre: 14/03/2027 22:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
-DTEND:20270315T030000Z
-DTSTART:20270314T050000Z
-SUMMARY:🔴 [INGLES III] Tarea EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso) Individual
-UID:0c6ae6e1-69df-4e08-82b8-a7a03d51a645@0c6a.org
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea EXPOSICION - TIPOS DE DATOS Y FUNCIONES PROPIAS C# Sem. 2 EXPOSICIONES Grupal Bloqueada Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 02/11/2026 00:00\n⏰ Cierre: 11/12/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20261212T045500Z
+DTSTART:20261102T050000Z
+SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea EXPOSICION - TIPOS DE DATOS Y FUNCIONES PROPIAS C# Sem. 2 EXPOSICIONES Grupal Bloqueada Formativa (Autoevaluación)
+UID:c55009cc-342b-40bf-a7f3-fc70206a375d@c550.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Tarea GESTION EN EL AULA 2: PREPOSITIONS OF PLACE Sem. 4 PRÁCTICAS EN CLASE Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 21/11/2026 10:30\n⏰ Cierre: 25/11/2026 13:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
+DTEND:20261125T180000Z
+DTSTART:20261121T153000Z
+SUMMARY:🟢 [10.00 de 10] [INGLES III] Tarea GESTION EN EL AULA 2: PREPOSITIONS OF PLACE Sem. 4 PRÁCTICAS EN CLASE Individual Bloqueada
+UID:1463967f-77c7-467d-aaf7-854d6321a448@1463.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SELF-ASSESSMENT: UNIT 8 Sem. 16 LECCIONES FRECUENTES Formativa (Autoevaluación)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 08/02/2027 00:00\n⏰ Cierre: 14/02/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
+DTEND:20270214T050000Z
+DTSTART:20270208T050000Z
+SUMMARY:🔴 [INGLES III] Cuestionario SELF-ASSESSMENT: UNIT 8 Sem. 16 LECCIONES FRECUENTES Formativa (Autoevaluación)
+UID:b7cf7076-1c48-4701-a2c0-8240ff0be1cd@b7cf.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea Práctica Experimental Sem. 7 PRÁCTICA EXPERIMENTAL Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 07/12/2026 00:00\n⏰ Cierre: 13/12/2026 23:58\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
+DTEND:20261214T045800Z
+DTSTART:20261207T050000Z
+SUMMARY:🟢 [9.00 de 10] [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea Práctica Experimental Sem. 7 PRÁCTICA EXPERIMENTAL Grupal Bloqueada
+UID:73ddf75f-a337-4854-b7e8-c6c870792c1e@73dd.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SELF-ASSESSMENT: UNIT 2 Sem. 3 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 14/11/2026 10:30\n⏰ Cierre: 18/11/2026 13:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
+DTEND:20261118T180000Z
+DTSTART:20261114T153000Z
+SUMMARY:🟢 [9.00 de 10] [INGLES III] Cuestionario SELF-ASSESSMENT: UNIT 2 Sem. 3 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)
+UID:8f7f6f45-ef30-415a-b343-01f7d6e8c506@8f7f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea EVALUACIÓN SUMATIVA Sem. 13 LECCIONES FRECUENTES Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 18/01/2027 00:00\n⏰ Cierre: 24/01/2027 23:30\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20270125T043000Z
+DTSTART:20270118T050000Z
+SUMMARY:🔴 [CÁLCULO INTEGRAL] Tarea EVALUACIÓN SUMATIVA Sem. 13 LECCIONES FRECUENTES Individual
+UID:30735c2b-e7f3-485c-8269-d1d4e371505f@3073.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Tarea Primera revisión del proyecto: propuesta y arquitectura inicial Sem. 4 PROYECTOS Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.50 de 10\n🚀 Apertura: 16/11/2026 00:00\n⏰ Cierre: 22/11/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
+DTEND:20261123T045900Z
+DTSTART:20261116T050000Z
+SUMMARY:🟢 [9.50 de 10] [FUNDAMENTOS DE BASE DE DATOS] Tarea Primera revisión del proyecto: propuesta y arquitectura inicial Sem. 4 PROYECTOS Grupal Bloqueada
+UID:d8f9ff67-8bdf-4ead-b223-571515cd6bc8@d8f9.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 1- TEMA 1-PRACTICA EXPERIMENTAL Sem. 3 PRÁCTICAS FUERA DE CLASE Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 09/11/2026 00:00\n⏰ Cierre: 15/11/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
 DTEND:20261116T045500Z
 DTSTART:20261109T050000Z
 SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 1- TEMA 1-PRACTICA EXPERIMENTAL Sem. 3 PRÁCTICAS FUERA DE CLASE Individual Bloqueada
-UID:04ea8c4f-6171-4e7d-875c-77d31ca50be0@04ea.org
+UID:9ff53f54-976a-4855-88e5-096508e85d62@9ff5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Tarea EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso) Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 14/03/2027 00:00\n⏰ Cierre: 14/03/2027 22:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
+DTEND:20270315T030000Z
+DTSTART:20270314T050000Z
+SUMMARY:🔴 [INGLES III] Tarea EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso) Individual
+UID:28445a0e-32e8-41f7-9f54-f84ff064ce33@2844.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea PRACTICA EXPERIMENTAL 4- UNIDAD 4 Sem. 15 PRÁCTICA EXPERIMENTAL Grupal\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 01/02/2027 00:00\n⏰ Cierre: 07/02/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20270207T050000Z
+DTSTART:20270201T050000Z
+SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea PRACTICA EXPERIMENTAL 4- UNIDAD 4 Sem. 15 PRÁCTICA EXPERIMENTAL Grupal
+UID:06e6602a-afa5-429c-8040-0ad4a158895d@06e6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Tarea GESTIÓN EN EL AULA 3: BOOK UNIT 1-2-3 Sem. 5 PRÁCTICAS EN CLASE Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 28/11/2026 10:30\n⏰ Cierre: 02/12/2026 13:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
+DTEND:20261202T180000Z
+DTSTART:20261128T153000Z
+SUMMARY:🟢 [10.00 de 10] [INGLES III] Tarea GESTIÓN EN EL AULA 3: BOOK UNIT 1-2-3 Sem. 5 PRÁCTICAS EN CLASE Individual Bloqueada
+UID:808bbbb5-111f-4229-ad05-285f3b15314b@808b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea PRACTICA EXPERIMENTAL 3- UNIDAD 3 Sem. 12 PRÁCTICA EXPERIMENTAL Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 11/01/2027 00:00\n⏰ Cierre: 17/01/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20270117T050000Z
+DTSTART:20270111T050000Z
+SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea PRACTICA EXPERIMENTAL 3- UNIDAD 3 Sem. 12 PRÁCTICA EXPERIMENTAL Individual
+UID:890df03a-9217-4b2b-89c5-21a4e01ec354@890d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Tarea TRABAJO AUTÓNOMO 3: READINGS 1-6 (LEEVO) Sem. 7 TAREAS Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 8.00 de 10\n🚀 Apertura: 12/12/2026 10:30\n⏰ Cierre: 20/12/2026 11:30\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
+DTEND:20261220T163000Z
+DTSTART:20261212T153000Z
+SUMMARY:🟢 [8.00 de 10] [INGLES III] Tarea TRABAJO AUTÓNOMO 3: READINGS 1-6 (LEEVO) Sem. 7 TAREAS Individual Bloqueada
+UID:ae20c723-c44a-4b53-8074-497fed520165@ae20.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea EVALUACION CORTE 02 Sem. 17 LECCIÓN PARCIAL Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 15/02/2027 00:00\n⏰ Cierre: 21/02/2027 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
+DTEND:20270222T045900Z
+DTSTART:20270215T050000Z
+SUMMARY:🔴 [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea EVALUACION CORTE 02 Sem. 17 LECCIÓN PARCIAL Individual
+UID:f9a3e257-2272-44cb-832e-482a0122c9e8@f9a3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario DIAGNOSTIC TEST Sem. 1 LECCIONES FRECUENTES Bloqueado Diagnóstico\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 7.83 de 10\n🚀 Apertura: 31/10/2026 09:45\n⏰ Cierre: 31/10/2026 10:30\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
+DTEND:20261031T153000Z
+DTSTART:20261031T144500Z
+SUMMARY:🟢 [7.83 de 10] [INGLES III] Cuestionario DIAGNOSTIC TEST Sem. 1 LECCIONES FRECUENTES Bloqueado Diagnóstico
+UID:fe3594ae-061d-4e8b-b4e0-b4cc069af263@fe35.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 14/03/2027 18:00\n⏰ Cierre: 14/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
+DTEND:20270314T230000Z
+DTSTART:20270314T230000Z
+SUMMARY:🔴 [SISTEMAS ELECTRÓNICOS DIGITALES] Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)
+UID:894701c7-218c-4cbe-8dab-18185ce8f0d5@8947.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea Teorema fundamental del Cálculo Sem. 11 TAREAS Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 04/01/2027 00:00\n⏰ Cierre: 10/01/2027 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20270111T045900Z
+DTSTART:20270104T050000Z
+SUMMARY:🔴 [CÁLCULO INTEGRAL] Tarea Teorema fundamental del Cálculo Sem. 11 TAREAS Individual
+UID:64750305-e039-42e2-b60d-11810e9ae431@6475.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 14/03/2027 18:00\n⏰ Cierre: 14/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20270314T230000Z
+DTSTART:20270314T230000Z
+SUMMARY:🔴 [CÁLCULO INTEGRAL] Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)
+UID:4ead455a-7792-4e92-bfff-a3bd2e40328e@4ead.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Cuestionario EVALUACION AD Sem. 6 LECCIONES FRECUENTES Bloqueado\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 30/11/2026 00:00\n⏰ Cierre: 04/12/2026 21:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
+DTEND:20261205T020000Z
+DTSTART:20261130T050000Z
+SUMMARY:🟢 [10.00 de 10] [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Cuestionario EVALUACION AD Sem. 6 LECCIONES FRECUENTES Bloqueado
+UID:22ed32cd-17f5-4b27-be8a-6d1db1af1dd8@22ed.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea Reglas de Integraciones directas Sem. 2 TAREAS Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 09/11/2026 00:00\n⏰ Cierre: 16/11/2026 17:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20261116T220000Z
+DTSTART:20261109T050000Z
+SUMMARY:🟢 [10.00 de 10] [CÁLCULO INTEGRAL] Tarea Reglas de Integraciones directas Sem. 2 TAREAS Individual Bloqueada
+UID:c99cbbca-9c5d-4d1b-9471-ad883b011415@c99c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea Estructuras de control en C# y lógica algorítmica Sem. 6 PRÁCTICA EXPERIMENTAL Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.10 de 10\n🚀 Apertura: 30/11/2026 00:00\n⏰ Cierre: 24/12/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20261225T045500Z
+DTSTART:20261130T050000Z
+SUMMARY:🟢 [9.10 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea Estructuras de control en C# y lógica algorítmica Sem. 6 PRÁCTICA EXPERIMENTAL Grupal Bloqueada
+UID:8a0e637e-baed-4798-b306-f7d21894c9e2@8a0e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Tarea TRABAJO AUTÓNOMO 1: PRESENT SIMPLE and WH-QUESTION Sem. 3 TAREAS Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 14/11/2026 10:30\n⏰ Cierre: 18/11/2026 13:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
+DTEND:20261118T180000Z
+DTSTART:20261114T153000Z
+SUMMARY:🟢 [10.00 de 10] [INGLES III] Tarea TRABAJO AUTÓNOMO 1: PRESENT SIMPLE and WH-QUESTION Sem. 3 TAREAS Individual Bloqueada
+UID:f71ee354-6635-409a-b197-86547f3c7a0d@f71e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 3- TEMAS 3 Y 4 Sem. 14 PRÁCTICAS EN CLASE Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 25/01/2027 00:00\n⏰ Cierre: 31/01/2027 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20270201T045500Z
+DTSTART:20270125T050000Z
+SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 3- TEMAS 3 Y 4 Sem. 14 PRÁCTICAS EN CLASE Individual
+UID:494a8e0c-50e9-4ae7-af3e-c83c423f17b0@494a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Tarea EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final) Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 07/03/2027 00:00\n⏰ Cierre: 07/03/2027 22:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
+DTEND:20270308T030000Z
+DTSTART:20270307T050000Z
+SUMMARY:🔴 [INGLES III] Tarea EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final) Individual
+UID:bbc14735-fb28-487c-aebf-973c77156bfd@bbc1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea EVALUACION 01 CORTE 01 Sem. 12 LECCIONES FRECUENTES Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 11/01/2027 00:00\n⏰ Cierre: 17/01/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
+DTEND:20270117T050000Z
+DTSTART:20270111T050000Z
+SUMMARY:🔴 [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea EVALUACION 01 CORTE 01 Sem. 12 LECCIONES FRECUENTES Individual
+UID:1665282d-4241-4139-9167-2a52d7438c6d@1665.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea PRÁCTICA EXPERIMENTAL 3. Aplicaciones Geométricas de la Integral definida Sem. 12 PRÁCTICA EXPERIMENTAL Grupal\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 11/01/2027 00:00\n⏰ Cierre: 17/01/2027 23:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20270118T040000Z
+DTSTART:20270111T050000Z
+SUMMARY:🔴 [CÁLCULO INTEGRAL] Tarea PRÁCTICA EXPERIMENTAL 3. Aplicaciones Geométricas de la Integral definida Sem. 12 PRÁCTICA EXPERIMENTAL Grupal
+UID:7c4913cc-1387-4179-8099-1de9bdbbff4c@7c49.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Tarea TALLER DE TRANSFORMACIÓN A MODELO RELACIONAL Sem. 10 TALLERES Individual Formativa (Autoevaluación)\n🏷️ Estado: ENVIADO / POR CALIFICAR\n🚀 Apertura: 28/12/2026 00:00\n⏰ Cierre: 03/01/2027 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
+DTEND:20270104T045900Z
+DTSTART:20261228T050000Z
+SUMMARY:🟡 [FUNDAMENTOS DE BASE DE DATOS] Tarea TALLER DE TRANSFORMACIÓN A MODELO RELACIONAL Sem. 10 TALLERES Individual Formativa (Autoevaluación)
+UID:2e8ef7ef-928a-494a-84ed-c4cd24dee0a6@2e8e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Cuestionario EVALUACIÓN DIAGNÓSTICA Sem. 1 LECCIONES FRECUENTES Bloqueado Diagnóstico\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 8.00 de 10\n🚀 Apertura: 26/10/2026 00:00\n⏰ Cierre: 30/10/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
+DTEND:20261031T045500Z
+DTSTART:20261026T050000Z
+SUMMARY:🟢 [8.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Cuestionario EVALUACIÓN DIAGNÓSTICA Sem. 1 LECCIONES FRECUENTES Bloqueado Diagnóstico
+UID:f1592b54-0a70-4d0c-b3ce-313e9f206fd9@f159.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Cuestionario EVALUACIÓN FORMATIVA DE CONOCIMIENTOS 4 Sem. 16 LECCIONES FRECUENTES Formativa (Autoevaluación)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 08/02/2027 00:00\n⏰ Cierre: 14/02/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
+DTEND:20270214T050000Z
+DTSTART:20270208T050000Z
+SUMMARY:🔴 [FUNDAMENTOS DE BASE DE DATOS] Cuestionario EVALUACIÓN FORMATIVA DE CONOCIMIENTOS 4 Sem. 16 LECCIONES FRECUENTES Formativa (Autoevaluación)
+UID:4d858873-f3ab-425d-8db9-0f5b48e47b69@4d85.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 07/03/2027 18:00\n⏰ Cierre: 07/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
+DTEND:20270307T230000Z
+DTSTART:20270307T230000Z
+SUMMARY:🔴 [FUNDAMENTOS DE BASE DE DATOS] Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)
+UID:1f6a06bb-d6d5-43d9-8131-76b99ba9907c@1f6a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Tarea PRÁCTICA UNIDAD 1 Sem. 4 PRÁCTICA EXPERIMENTAL Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 16/11/2026 00:00\n⏰ Cierre: 25/11/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
+DTEND:20261126T045900Z
+DTSTART:20261116T050000Z
+SUMMARY:🟢 [10.00 de 10] [SISTEMAS ELECTRÓNICOS DIGITALES] Tarea PRÁCTICA UNIDAD 1 Sem. 4 PRÁCTICA EXPERIMENTAL Grupal Bloqueada
+UID:f296e164-eb1d-44d3-9d86-19cc07f21f26@f296.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea PRÁCTICA EXPERIMENTAL 1. Reglas de integración de funciones Sem. 3 PRÁCTICA EXPERIMENTAL Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.40 de 10\n🚀 Apertura: 09/11/2026 00:00\n⏰ Cierre: 17/11/2026 23:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20261118T040000Z
+DTSTART:20261109T050000Z
+SUMMARY:🟢 [9.40 de 10] [CÁLCULO INTEGRAL] Tarea PRÁCTICA EXPERIMENTAL 1. Reglas de integración de funciones Sem. 3 PRÁCTICA EXPERIMENTAL Grupal Bloqueada
+UID:86b29db2-5458-4ed5-adeb-04530af4f1ae@86b2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea MINI-PROYECTO- EXPOSICION Y EVIDENCIA DE TRABAJO Sem. 16 EXPOSICIONES Grupal Formativa (Autoevaluación)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 08/02/2027 00:00\n⏰ Cierre: 14/02/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20270214T230000Z
+DTSTART:20270208T050000Z
+SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea MINI-PROYECTO- EXPOSICION Y EVIDENCIA DE TRABAJO Sem. 16 EXPOSICIONES Grupal Formativa (Autoevaluación)
+UID:a0f86f67-b13d-474d-bf9e-d4be61ea80c7@a0f8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea PRUEBA DE DIAGNÓSTICO Sem. 1 LECCIONES FRECUENTES Individual Bloqueada Diagnóstico\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 26/10/2026 00:00\n⏰ Cierre: 12/11/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20261113T045500Z
+DTSTART:20261026T050000Z
+SUMMARY:🟢 [9.00 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea PRUEBA DE DIAGNÓSTICO Sem. 1 LECCIONES FRECUENTES Individual Bloqueada Diagnóstico
+UID:7d20e772-95eb-4d14-9dc0-e1f57d524c95@7d20.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea TALLER EJERCICIOS ALGORITMOS Sem. 1 TALLERES Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 26/10/2026 00:00\n⏰ Cierre: 12/11/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20261113T045500Z
+DTSTART:20261026T050000Z
+SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea TALLER EJERCICIOS ALGORITMOS Sem. 1 TALLERES Individual Bloqueada
+UID:f1652131-dfec-4cec-834b-cec901805c16@f165.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 07/03/2027 18:00\n⏰ Cierre: 07/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
+DTEND:20270307T230000Z
+DTSTART:20270307T230000Z
+SUMMARY:🔴 [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)
+UID:be9e037f-1dcb-4aa9-9ef5-bc76d9d454c4@be9e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Tarea Diagnóstico de un sistema real Sem. 1 PRÁCTICAS EN CLASE Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 26/10/2026 00:00\n⏰ Cierre: 01/11/2026 10:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
+DTEND:20261101T150000Z
+DTSTART:20261026T050000Z
+SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Tarea Diagnóstico de un sistema real Sem. 1 PRÁCTICAS EN CLASE Individual Bloqueada
+UID:13004f1b-6256-4e36-9e95-288a1dfe40a3@1300.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea ACTIVE DIRECTORY Y GPO Sem. 6 TALLERES Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 30/11/2026 00:00\n⏰ Cierre: 06/12/2026 23:30\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
+DTEND:20261207T043000Z
+DTSTART:20261130T050000Z
+SUMMARY:🟢 [9.00 de 10] [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea ACTIVE DIRECTORY Y GPO Sem. 6 TALLERES Individual Bloqueada
+UID:0bea3e6d-ef28-41e7-9dd5-e9395196b2c6@0bea.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea EJERCICIOS PROPUESTOS . ALGORITMOS Sem. 2 TAREAS Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 02/11/2026 00:00\n⏰ Cierre: 15/11/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20261116T045500Z
+DTSTART:20261102T050000Z
+SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea EJERCICIOS PROPUESTOS . ALGORITMOS Sem. 2 TAREAS Grupal Bloqueada
+UID:efc67185-b4fb-46d7-b2f6-1e5e2edc488f@efc6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea Propiedades de las integrales indefinidas Sem. 1 TAREAS Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 7.01 de 10\n🚀 Apertura: 26/10/2026 00:00\n⏰ Cierre: 03/11/2026 05:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20261103T100000Z
+DTSTART:20261026T050000Z
+SUMMARY:🟢 [7.01 de 10] [CÁLCULO INTEGRAL] Tarea Propiedades de las integrales indefinidas Sem. 1 TAREAS Individual Bloqueada
+UID:2cd504eb-328a-4b9b-a281-8e350c326d06@2cd5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Cuestionario EVALUACIÓN PARCIAL CORTE I Sem. 9 LECCIÓN PARCIAL Bloqueado\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 16/12/2026 00:00\n⏰ Cierre: 16/12/2026 22:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
+DTEND:20261217T030000Z
+DTSTART:20261216T050000Z
+SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Cuestionario EVALUACIÓN PARCIAL CORTE I Sem. 9 LECCIÓN PARCIAL Bloqueado
+UID:b2cc4f14-084b-4fd1-905c-2418c4bcef86@b2cc.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Cuestionario EVALUACION DIAGNÓSTICO Sem. 1 LECCIONES FRECUENTES Bloqueado Diagnóstico\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 8.00 de 10\n🚀 Apertura: 26/10/2026 00:00\n⏰ Cierre: 09/11/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
+DTEND:20261110T045900Z
+DTSTART:20261026T050000Z
+SUMMARY:🟢 [8.00 de 10] [SISTEMAS ELECTRÓNICOS DIGITALES] Cuestionario EVALUACION DIAGNÓSTICO Sem. 1 LECCIONES FRECUENTES Bloqueado Diagnóstico
+UID:000e1620-ae86-450b-be73-d025ddd71946@000e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SELF-ASSESSMENT: UNIT 6 Sem. 11 LECCIONES FRECUENTES Formativa (Autoevaluación)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 04/01/2027 00:00\n⏰ Cierre: 10/01/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
+DTEND:20270110T050000Z
+DTSTART:20270104T050000Z
+SUMMARY:🔴 [INGLES III] Cuestionario SELF-ASSESSMENT: UNIT 6 Sem. 11 LECCIONES FRECUENTES Formativa (Autoevaluación)
+UID:75216d25-57d6-4518-8c1c-4354dd57c936@7521.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 2- TEMA 3 Sem. 10 PRÁCTICAS EN CLASE Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 28/12/2026 00:00\n⏰ Cierre: 03/01/2027 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20270104T045500Z
+DTSTART:20261228T050000Z
+SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 2- TEMA 3 Sem. 10 PRÁCTICAS EN CLASE Individual
+UID:541be26b-c762-492d-ac52-0e52a1ab17a1@541b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SELF-ASSESSMENT: UNIT 7 Sem. 14 LECCIONES FRECUENTES Formativa (Autoevaluación)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 25/01/2027 00:00\n⏰ Cierre: 31/01/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
+DTEND:20270131T050000Z
+DTSTART:20270125T050000Z
+SUMMARY:🔴 [INGLES III] Cuestionario SELF-ASSESSMENT: UNIT 7 Sem. 14 LECCIONES FRECUENTES Formativa (Autoevaluación)
+UID:09c88c9e-a424-4262-baf2-9f655dd36df9@09c8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 2- TEMA 1 Sem. 6 PRÁCTICAS EN CLASE Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 30/11/2026 00:00\n⏰ Cierre: 11/12/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20261212T045500Z
+DTSTART:20261130T050000Z
+SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 2- TEMA 1 Sem. 6 PRÁCTICAS EN CLASE Individual Bloqueada
+UID:ad4933ec-c20f-4e8a-8d72-5891de0d784d@ad49.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Tarea EVALUACION FRECUENTE Sem. 5 LECCIONES FRECUENTES Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 23/11/2026 15:47\n⏰ Cierre: 29/11/2026 23:47\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
+DTEND:20261130T044700Z
+DTSTART:20261123T204700Z
+SUMMARY:🟢 [10.00 de 10] [SISTEMAS ELECTRÓNICOS DIGITALES] Tarea EVALUACION FRECUENTE Sem. 5 LECCIONES FRECUENTES Individual Bloqueada
+UID:3e88976f-2ce7-4359-b91a-f78a4a30d5a6@3e88.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Tarea Taller en clase sobre tipos de datos Sem. 3 TALLERES Grupal Bloqueada Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 09/11/2026 00:00\n⏰ Cierre: 20/11/2026 08:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
+DTEND:20261120T135900Z
+DTSTART:20261109T050000Z
+SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Tarea Taller en clase sobre tipos de datos Sem. 3 TALLERES Grupal Bloqueada Formativa (Autoevaluación)
+UID:33bf3b8b-2f26-4dc6-8261-85b981d4eaa3@33bf.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea Instalación y Administración de Ubuntu Sem. 15 PRÁCTICAS EN CLASE Individual Formativa (Autoevaluación)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 01/02/2027 00:00\n⏰ Cierre: 07/02/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
+DTEND:20270207T050000Z
+DTSTART:20270201T050000Z
+SUMMARY:🔴 [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea Instalación y Administración de Ubuntu Sem. 15 PRÁCTICAS EN CLASE Individual Formativa (Autoevaluación)
+UID:a608bcd2-aba7-475f-8afa-09a3bf821a99@a608.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea Practica Experimental UInidad 01 Sem. 4 PRÁCTICA EXPERIMENTAL Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 16/11/2026 00:00\n⏰ Cierre: 24/11/2026 23:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
+DTEND:20261125T040000Z
+DTSTART:20261116T050000Z
+SUMMARY:🟢 [9.00 de 10] [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea Practica Experimental UInidad 01 Sem. 4 PRÁCTICA EXPERIMENTAL Individual Bloqueada
+UID:eaa07a03-ce7f-4268-a7c0-eb0274f2975d@eaa0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea EXPOSICIÓN 2 Volumen de un sólido Sem. 14 EXPOSICIONES Grupal\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 25/01/2027 00:00\n⏰ Cierre: 31/01/2027 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20270201T045900Z
+DTSTART:20270125T050000Z
+SUMMARY:🔴 [CÁLCULO INTEGRAL] Tarea EXPOSICIÓN 2 Volumen de un sólido Sem. 14 EXPOSICIONES Grupal
+UID:366caf0b-bcfd-42b3-b0f7-d8633a0d9da4@366c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Tarea Diseño de esquema de datos de un sistema de información real Sem. 3 TAREAS Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 09/11/2026 00:00\n⏰ Cierre: 15/11/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
+DTEND:20261116T045900Z
+DTSTART:20261109T050000Z
+SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Tarea Diseño de esquema de datos de un sistema de información real Sem. 3 TAREAS Individual Bloqueada
+UID:2478f5cd-ddbb-4b99-9422-710de00151a7@2478.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea INTEGRACIÓN POR PARTES Sem. 6 TAREAS Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 30/11/2026 00:00\n⏰ Cierre: 06/12/2026 23:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20261207T040000Z
+DTSTART:20261130T050000Z
+SUMMARY:🟢 [10.00 de 10] [CÁLCULO INTEGRAL] Tarea INTEGRACIÓN POR PARTES Sem. 6 TAREAS Individual Bloqueada
+UID:9d103612-952a-4088-be3d-dea7762fa40a@9d10.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Tarea Del mundo real al modelo E-R: diseño conceptual de un sistema de información Sem. 5 PRÁCTICA EXPERIMENTAL Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 23/11/2026 00:00\n⏰ Cierre: 29/11/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
+DTEND:20261130T045900Z
+DTSTART:20261123T050000Z
+SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Tarea Del mundo real al modelo E-R: diseño conceptual de un sistema de información Sem. 5 PRÁCTICA EXPERIMENTAL Grupal Bloqueada
+UID:54df804b-c409-472b-97ad-9c00d55de979@54df.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 2- TEMA 2 Sem. 7 PRÁCTICAS EN CLASE Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 07/12/2026 00:00\n⏰ Cierre: 13/12/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20261214T045500Z
+DTSTART:20261207T050000Z
+SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 2- TEMA 2 Sem. 7 PRÁCTICAS EN CLASE Individual Bloqueada
+UID:6f7470ac-d4d3-41c5-a4a2-7a73146a1300@6f74.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SUMMATIVE ASSESSMENT UNITS 5-6 Sem. 12 LECCIÓN PARCIAL\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 11/01/2027 00:00\n⏰ Cierre: 17/01/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
+DTEND:20270117T050000Z
+DTSTART:20270111T050000Z
+SUMMARY:🔴 [INGLES III] Cuestionario SUMMATIVE ASSESSMENT UNITS 5-6 Sem. 12 LECCIÓN PARCIAL
+UID:24447e4f-3c34-4fe8-8861-2d6c4cd85c8e@2444.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 14/03/2027 18:00\n⏰ Cierre: 14/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
+DTEND:20270314T230000Z
+DTSTART:20270314T230000Z
+SUMMARY:🔴 [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)
+UID:301e36f8-bd58-4f0b-b493-4b4f250dda44@301e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea Integración por sustitución simple Sem. 4 TALLERES Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 8.00 de 10\n🚀 Apertura: 16/11/2026 00:00\n⏰ Cierre: 24/11/2026 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20261124T050000Z
+DTSTART:20261116T050000Z
+SUMMARY:🟢 [8.00 de 10] [CÁLCULO INTEGRAL] Tarea Integración por sustitución simple Sem. 4 TALLERES Grupal Bloqueada
+UID:436ec29f-8aef-49c1-8b72-3fea6a362572@436e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SELF-ASSESSMENT: UNIT 4 Sem. 7 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 12/12/2026 10:30\n⏰ Cierre: 16/12/2026 22:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
+DTEND:20261217T030000Z
+DTSTART:20261212T153000Z
+SUMMARY:🟢 [9.00 de 10] [INGLES III] Cuestionario SELF-ASSESSMENT: UNIT 4 Sem. 7 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)
+UID:cd6a287c-7154-40c5-bf6d-baaf3d92ae8e@cd6a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea EVALUACION PARCIAL CORTE 2 Sem. 17 LECCIÓN PARCIAL Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 15/02/2027 00:00\n⏰ Cierre: 21/02/2027 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20270222T045500Z
+DTSTART:20270215T050000Z
+SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea EVALUACION PARCIAL CORTE 2 Sem. 17 LECCIÓN PARCIAL Individual
+UID:14446d32-3728-43e7-8dc5-b9f623726670@1444.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Cuestionario LECCIÓN FRECUENTE 2 Sem. 13 LECCIONES FRECUENTES Formativa (Autoevaluación)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 18/01/2027 00:00\n⏰ Cierre: 24/01/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20270124T050000Z
+DTSTART:20270118T050000Z
+SUMMARY:🔴 [CÁLCULO INTEGRAL] Cuestionario LECCIÓN FRECUENTE 2 Sem. 13 LECCIONES FRECUENTES Formativa (Autoevaluación)
+UID:2fb5aac6-d972-4779-adb4-824b376d3718@2fb5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SUMMATIVE ASSESSMENT UNITS 7-8 Sem. 17 LECCIÓN PARCIAL\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 15/02/2027 00:00\n⏰ Cierre: 21/02/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
+DTEND:20270221T050000Z
+DTSTART:20270215T050000Z
+SUMMARY:🔴 [INGLES III] Cuestionario SUMMATIVE ASSESSMENT UNITS 7-8 Sem. 17 LECCIÓN PARCIAL
+UID:37f005cf-6944-452e-8331-d94389e8321b@37f0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea PRÁCTICA EXPERIMENTAL 4. Volumen de un sólido de rotación por el método de capas cilíndricas Sem. 15 PRÁCTICA EXPERIMENTAL Grupal\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 01/02/2027 00:00\n⏰ Cierre: 07/02/2027 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20270208T045900Z
+DTSTART:20270201T050000Z
+SUMMARY:🔴 [CÁLCULO INTEGRAL] Tarea PRÁCTICA EXPERIMENTAL 4. Volumen de un sólido de rotación por el método de capas cilíndricas Sem. 15 PRÁCTICA EXPERIMENTAL Grupal
+UID:449a268b-5855-4e0a-ab03-262a152ccfb8@449a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Tarea Exploración y operación básica de un SGBD real Sem. 2 PRÁCTICA EXPERIMENTAL Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 02/11/2026 00:00\n⏰ Cierre: 08/11/2026 11:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
+DTEND:20261108T160000Z
+DTSTART:20261102T050000Z
+SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Tarea Exploración y operación básica de un SGBD real Sem. 2 PRÁCTICA EXPERIMENTAL Individual Bloqueada
+UID:70cc67d2-c3de-4478-a256-7a97f1b7e00b@70cc.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea Practica Experimental Unidad 03 Sem. 13 PRÁCTICA EXPERIMENTAL Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 18/01/2027 00:00\n⏰ Cierre: 24/01/2027 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
+DTEND:20270125T045900Z
+DTSTART:20270118T050000Z
+SUMMARY:🔴 [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea Practica Experimental Unidad 03 Sem. 13 PRÁCTICA EXPERIMENTAL Individual
+UID:0775ea84-5ecc-40bd-9beb-024f8316527f@0775.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea Eva. AD Sem. 6 LECCIONES FRECUENTES Individual Bloqueada Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 30/11/2026 00:00\n⏰ Cierre: 06/12/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
+DTEND:20261207T045900Z
+DTSTART:20261130T050000Z
+SUMMARY:🟢 [9.00 de 10] [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea Eva. AD Sem. 6 LECCIONES FRECUENTES Individual Bloqueada Formativa (Autoevaluación)
+UID:2985ef4f-3110-493b-8b0d-956f71826dcc@2985.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Tarea PRACTICA UNIDAD 2 Sem. 9 PRÁCTICA EXPERIMENTAL Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 21/12/2026 00:00\n⏰ Cierre: 21/12/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
+DTEND:20261222T045900Z
+DTSTART:20261221T050000Z
+SUMMARY:🟢 [10.00 de 10] [SISTEMAS ELECTRÓNICOS DIGITALES] Tarea PRACTICA UNIDAD 2 Sem. 9 PRÁCTICA EXPERIMENTAL Grupal Bloqueada
+UID:dc5211a8-3df1-4bcf-82ba-b45114d3dcc2@dc52.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Cuestionario SELF-ASSESSMENT: UNIT 1 Sem. 2 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 07/11/2026 10:30\n⏰ Cierre: 11/11/2026 13:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
+DTEND:20261111T180000Z
+DTSTART:20261107T153000Z
+SUMMARY:🟢 [9.00 de 10] [INGLES III] Cuestionario SELF-ASSESSMENT: UNIT 1 Sem. 2 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)
+UID:e091d7ab-8ad8-421c-8459-4dbbf68beab2@e091.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Tarea TRABAJO AUTÓNOMO 2: GROUP WORK / My Favorite Subject in the University Sem. 6 TAREAS Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 05/12/2026 08:30\n⏰ Cierre: 05/12/2026 14:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
+DTEND:20261205T190000Z
+DTSTART:20261205T133000Z
+SUMMARY:🟢 [9.00 de 10] [INGLES III] Tarea TRABAJO AUTÓNOMO 2: GROUP WORK / My Favorite Subject in the University Sem. 6 TAREAS Grupal Bloqueada
+UID:102b195f-a201-4dd2-91af-3ce5b099066c@102b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Tarea evaluación parcial Sem. 7 LECCIÓN PARCIAL Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 3.00 de 10\n🚀 Apertura: 07/12/2026 15:46\n⏰ Cierre: 12/12/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
+DTEND:20261213T045500Z
+DTSTART:20261207T204600Z
+SUMMARY:🟢 [3.00 de 10] [SISTEMAS ELECTRÓNICOS DIGITALES] Tarea evaluación parcial Sem. 7 LECCIÓN PARCIAL Individual Bloqueada
+UID:7e9d2c88-192a-4621-8c3a-487ab4296ab2@7e9d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea EVALUACIÓN FRECUENTE Sem. 5 LECCIONES FRECUENTES Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 7.01 de 10\n🚀 Apertura: 24/11/2026 00:00\n⏰ Cierre: 24/11/2026 21:45\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20261125T024500Z
+DTSTART:20261124T050000Z
+SUMMARY:🟢 [7.01 de 10] [CÁLCULO INTEGRAL] Tarea EVALUACIÓN FRECUENTE Sem. 5 LECCIONES FRECUENTES Individual Bloqueada
+UID:8f7ceaeb-99ef-4382-87c3-862190bb82e9@8f7c.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea Practica Experimental Sem. 16 PRÁCTICA EXPERIMENTAL Grupal\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 08/02/2027 00:00\n⏰ Cierre: 14/02/2027 23:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
 DTEND:20270215T040000Z
 DTSTART:20270208T050000Z
 SUMMARY:🔴 [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea Practica Experimental Sem. 16 PRÁCTICA EXPERIMENTAL Grupal
-UID:78777991-7eff-465e-92d2-2ef8cd8b4e23@7877.org
+UID:49d4865b-908a-4671-913b-793be4525ae0@49d4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea AUTOEVALUACIÓN Sem. 6 PRÁCTICAS FUERA DE CLASE Individual Bloqueada Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 03/12/2026 00:00\n⏰ Cierre: 06/12/2026 23:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20261207T040000Z
+DTSTART:20261203T050000Z
+SUMMARY:🟢 [10.00 de 10] [CÁLCULO INTEGRAL] Tarea AUTOEVALUACIÓN Sem. 6 PRÁCTICAS FUERA DE CLASE Individual Bloqueada Formativa (Autoevaluación)
+UID:941568a1-2702-4ca1-bbee-dfb492f3c775@9415.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 4- TEMAS 1 Y 2 Sem. 15 TALLERES Grupal\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 01/02/2027 00:00\n⏰ Cierre: 07/02/2027 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20270208T045500Z
+DTSTART:20270201T050000Z
+SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea TAREA- EJERCICIOS PROPUESTOS UNIDAD 4- TEMAS 1 Y 2 Sem. 15 TALLERES Grupal
+UID:49fff1b3-c2bd-47e1-89a6-4ef79a4054fd@49ff.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Tarea Presentación del proyecto del semestre Sem. 6 TALLERES Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 30/11/2026 00:00\n⏰ Cierre: 05/12/2026 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
+DTEND:20261205T050000Z
+DTSTART:20261130T050000Z
+SUMMARY:🟢 [10.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Tarea Presentación del proyecto del semestre Sem. 6 TALLERES Grupal Bloqueada
+UID:6458cf10-5948-481d-83df-4e133c5191e1@6458.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea EVALUACION PRIMER CORTE EVALUATIVO Sem. 9 LECCIÓN PARCIAL Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 24/12/2026 13:31\n⏰ Cierre: 26/12/2026 09:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
+DTEND:20261226T140000Z
+DTSTART:20261224T183100Z
+SUMMARY:🟢 [10.00 de 10] [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea EVALUACION PRIMER CORTE EVALUATIVO Sem. 9 LECCIÓN PARCIAL Individual Bloqueada
+UID:147979ca-b6ae-4524-b5af-8a6c95ac1c7e@1479.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 07/03/2027 18:00\n⏰ Cierre: 07/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20270307T230000Z
+DTSTART:20270307T230000Z
+SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)
+UID:697f8197-064c-4c92-bbb9-4e3825cf3058@697f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 07/03/2027 18:00\n⏰ Cierre: 07/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
+DTEND:20270307T230000Z
+DTSTART:20270307T230000Z
+SUMMARY:🔴 [SISTEMAS ELECTRÓNICOS DIGITALES] Cuestionario EXAMEN FINAL Sem. 19 EXAMEN FINAL (Examen Final)
+UID:8a1f955f-5a0a-4c0d-9ce1-19b337e29cd1@8a1f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE BASE DE DATOS\n📝 Tarea/Evaluación: Cuestionario EVALUACIÓN FORMATIVA DE CONOCIMIENTOS 1 Sem. 3 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 09/11/2026 00:00\n⏰ Cierre: 18/11/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUT
+DTEND:20261119T045900Z
+DTSTART:20261109T050000Z
+SUMMARY:🟢 [9.00 de 10] [FUNDAMENTOS DE BASE DE DATOS] Cuestionario EVALUACIÓN FORMATIVA DE CONOCIMIENTOS 1 Sem. 3 LECCIONES FRECUENTES Bloqueado Formativa (Autoevaluación)
+UID:ade6c473-9644-4f2f-941d-99a62c6ff7bf@ade6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea PRUEBA DE DIAGNÓSTICO Sem. 1 PRÁCTICAS EN CLASE Individual Bloqueada Diagnóstico\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 6.00 de 10\n🚀 Apertura: 27/10/2026 15:41\n⏰ Cierre: 27/10/2026 22:30\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20261028T033000Z
+DTSTART:20261027T204100Z
+SUMMARY:🟢 [6.00 de 10] [CÁLCULO INTEGRAL] Tarea PRUEBA DE DIAGNÓSTICO Sem. 1 PRÁCTICAS EN CLASE Individual Bloqueada Diagnóstico
+UID:882e6891-6b0c-4a93-8481-64cdf7de3fec@882e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea EVALUACIÓN PARCIAL 2 Sem. 17 LECCIÓN PARCIAL Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 15/02/2027 00:00\n⏰ Cierre: 21/02/2027 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20270221T050000Z
+DTSTART:20270215T050000Z
+SUMMARY:🔴 [CÁLCULO INTEGRAL] Tarea EVALUACIÓN PARCIAL 2 Sem. 17 LECCIÓN PARCIAL Individual
+UID:493ef21d-1150-42bb-acc1-40b675fa45fc@493e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea EVALUACION FRECUENTE- ESTRUCTURA DE DATOS Y MODULARIDAD Sem. 11 LECCIONES FRECUENTES Individual\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 28/12/2026 00:00\n⏰ Cierre: 31/12/2026 00:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20261231T050000Z
+DTSTART:20261228T050000Z
+SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Tarea EVALUACION FRECUENTE- ESTRUCTURA DE DATOS Y MODULARIDAD Sem. 11 LECCIONES FRECUENTES Individual
+UID:5026d349-6a35-4674-b2cd-7c4fcd567ee4@5026.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Tarea VIDEO DE EXPOSICION - GRUPAL- C# Sem. 9 EXPOSICIONES Grupal Bloqueada Formativa (Autoevaluación)\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.50 de 10\n🚀 Apertura: 21/12/2026 07:00\n⏰ Cierre: 23/12/2026 23:55\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20261224T045500Z
+DTSTART:20261221T120000Z
+SUMMARY:🟢 [9.50 de 10] [FUNDAMENTOS DE PROGRAMACIÓN] Tarea VIDEO DE EXPOSICION - GRUPAL- C# Sem. 9 EXPOSICIONES Grupal Bloqueada Formativa (Autoevaluación)
+UID:e2cd471c-66cc-4683-b413-709c32deaf16@e2cd.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: FUNDAMENTOS DE PROGRAMACIÓN\n📝 Tarea/Evaluación: Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)\n🏷️ Estado: PENDIENTE / SIN ENTREGAR\n🚀 Apertura: 14/03/2027 18:00\n⏰ Cierre: 14/03/2027 18:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUO
+DTEND:20270314T230000Z
+DTSTART:20270314T230000Z
+SUMMARY:🔴 [FUNDAMENTOS DE PROGRAMACIÓN] Cuestionario EXAMEN SUSPENSO Sem. 20 EXAMEN SUSPENSO (Examen Suspenso)
+UID:a38da812-cab5-4586-b838-4dd5cca7e19b@a38d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CÁLCULO INTEGRAL\n📝 Tarea/Evaluación: Tarea PRÁCTICA EXPERIMENTAL 2. Integración de funciones trigonométricas. Sem. 7 PRÁCTICA EXPERIMENTAL Grupal Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 8.00 de 10\n🚀 Apertura: 07/12/2026 00:00\n⏰ Cierre: 09/12/2026 21:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRTS
+DTEND:20261210T020000Z
+DTSTART:20261207T050000Z
+SUMMARY:🟢 [8.00 de 10] [CÁLCULO INTEGRAL] Tarea PRÁCTICA EXPERIMENTAL 2. Integración de funciones trigonométricas. Sem. 7 PRÁCTICA EXPERIMENTAL Grupal Bloqueada
+UID:c1fc61b3-d408-4d3d-bb73-751ddb9749bb@c1fc.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: CONFIGURACIONES DE SISTEMAS OPERATIVOS\n📝 Tarea/Evaluación: Tarea Conceptos básicos y clasificación de sistemas operativos Sem. 5 PRÁCTICAS FUERA DE CLASE Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 9.00 de 10\n🚀 Apertura: 23/11/2026 00:00\n⏰ Cierre: 29/11/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTSLL
+DTEND:20261130T045900Z
+DTSTART:20261123T050000Z
+SUMMARY:🟢 [9.00 de 10] [CONFIGURACIONES DE SISTEMAS OPERATIVOS] Tarea Conceptos básicos y clasificación de sistemas operativos Sem. 5 PRÁCTICAS FUERA DE CLASE Individual Bloqueada
+UID:44baeeec-169f-4c9d-b9d0-55ebda0d7ca1@44ba.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: INGLES III\n📝 Tarea/Evaluación: Tarea GESTIÓN EN EL AULA 1: POSSESSIVE ADJECTIVES Sem. 2 PRÁCTICAS EN CLASE Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 07/11/2026 10:30\n⏰ Cierre: 11/11/2026 13:00\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUM
+DTEND:20261111T180000Z
+DTSTART:20261107T153000Z
+SUMMARY:🟢 [10.00 de 10] [INGLES III] Tarea GESTIÓN EN EL AULA 1: POSSESSIVE ADJECTIVES Sem. 2 PRÁCTICAS EN CLASE Individual Bloqueada
+UID:0c0e480e-b275-4a18-be60-33ce4e6b4875@0c0e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:📌 Materia: SISTEMAS ELECTRÓNICOS DIGITALES\n📝 Tarea/Evaluación: Tarea TAREA SEMANA 6 Sem. 6 TAREAS Individual Bloqueada\n🏷️ Estado: COMPLETADO / EVALUADO\n📊 Nota: 10.00 de 10\n🚀 Apertura: 30/11/2026 00:00\n⏰ Cierre: 13/12/2026 23:59\n🔗 Enlace SGA: https://sga.uteq.edu.ec/alu_documentos?action=actividades_materia&id=OOPPPQQQRRRSSPRLTRUR
+DTEND:20261214T045900Z
+DTSTART:20261130T050000Z
+SUMMARY:🟢 [10.00 de 10] [SISTEMAS ELECTRÓNICOS DIGITALES] Tarea TAREA SEMANA 6 Sem. 6 TAREAS Individual Bloqueada
+UID:14b784a0-bdda-450e-b329-f552f25f2899@14b7.org
 END:VEVENT
 END:VCALENDAR
